@@ -1,0 +1,2794 @@
+{
+ "about": "All records used by the skills, merged by tools/build.py.",
+ "rules": [
+  {
+   "id": "dld.transfer_fee",
+   "title": "Fee for registering a property sale (transfer fee)",
+   "value": 0.04,
+   "unit": "share of the sale value",
+   "formula": "0.04 × sale value",
+   "applies_to": "registering the sale of a completed property in the Real Property Register",
+   "payer": "Seller and buyer in equal shares unless agreed otherwise (ECR 30/2013, art. 3(1)). The DLD page shows Seller 2%, Buyer 2%.",
+   "effective_from": "2013-09-18",
+   "effective_from_basis": "date of issue; in force on publication in the Official Gazette (art. 11)",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr30_2013",
+     "where": "Schedule, item 1 (4% of the value of the sale contract); art. 3(1)"
+    },
+    {
+     "id": "dld_sale",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "see_also": "https://taza.ae/buy/",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.oqood_fee",
+   "title": "Fee for registering an off-plan sale in the interim register (Oqood)",
+   "value": 0.04,
+   "unit": "share of the sale value",
+   "formula": "0.04 × sale value",
+   "applies_to": "first sale of an off-plan unit by the developer, registered on the Oqood portal",
+   "payer": "DLD page: the seller (developer) 2% and the purchaser 2% of the sale value. The sale contract may agree otherwise (ECR 30/2013, art. 3(1)).",
+   "effective_from": "2013-09-18",
+   "effective_from_basis": "date of issue of ECR 30/2013, whose schedule covers completed, under-construction and off-plan property (art. 2); in force on publication",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_initial_sale",
+     "where": "Fees"
+    },
+    {
+     "id": "ecr30_2013",
+     "where": "art. 2; Schedule, item 1"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.oqood_registration_deadline",
+   "title": "Deadline for registering an off-plan sale contract",
+   "value": 90,
+   "unit": "days from signing the sale and purchase contract",
+   "applies_to": "off-plan sale and purchase contracts between a developer and a purchaser",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_initial_sale",
+     "where": "Terms, item 3"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.oqood_developer_fee",
+   "title": "Developer's self-registration fee on the Oqood portal",
+   "value": 1000,
+   "unit": "AED per registration",
+   "applies_to": "provisional (off-plan) sale registered by the developer on the Oqood portal",
+   "payer": "listed by DLD as a fee of the developers' portal; who bears it is a matter of the sale contract",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_initial_sale",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Not added by purchase_costs(), which counts the purchaser's lines.",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.title_deed_fee",
+   "title": "Title deed issuance fee",
+   "value": 250,
+   "unit": "AED per title deed",
+   "applies_to": "issuing a title deed on a sale; also listed for a mortgage on a property with an ordinary or usufruct title deed",
+   "effective_from": "2013-09-18",
+   "effective_from_basis": "date of issue of ECR 30/2013; in force on publication",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr30_2013",
+     "where": "Schedule, item 22"
+    },
+    {
+     "id": "dld_sale",
+     "where": "Fees, Additional Fees"
+    },
+    {
+     "id": "dld_mortgage",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.map_fee",
+   "title": "Map fee on a sale",
+   "value": {
+    "apartment_or_villa": 250,
+    "land_unified_map": 225,
+    "land_outside_dm": 100
+   },
+   "unit": "AED per sale",
+   "applies_to": "apartment_or_villa: villas and apartments; land_unified_map: land on the unified map of Dubai Municipality; land_outside_dm: land outside the jurisdiction of Dubai Municipality",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_sale",
+     "where": "Fees, Additional Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.knowledge_fee",
+   "title": "Knowledge fee",
+   "value": 10,
+   "unit": "AED per procedure",
+   "applies_to": "each registration procedure (sale, initial sale, mortgage, Ejari)",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the pages; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_sale",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_initial_sale",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_mortgage",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.innovation_fee",
+   "title": "Innovation fee",
+   "value": 10,
+   "unit": "AED per procedure",
+   "applies_to": "each registration procedure (sale, initial sale, mortgage, Ejari)",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the pages; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_sale",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_initial_sale",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_mortgage",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.trustee_fee_sale",
+   "title": "Real estate registration trustee (service partner) fee on a sale",
+   "value": [
+    {
+     "sale_value_lt": 500000,
+     "fee": 2000
+    },
+    {
+     "sale_value_gte": 500000,
+     "fee": 4000
+    }
+   ],
+   "unit": "AED per sale, before VAT",
+   "formula": "2,000 if the sale value is below AED 500,000, otherwise 4,000; plus VAT (see uae.vat_rate): AED 2,100 or 4,200",
+   "applies_to": "sales registered through a Real Estate Registration Trustee office",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the pages; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_sale",
+     "where": "Fees, Service Partner Fees"
+    },
+    {
+     "id": "dld_sale_mortgaged",
+     "where": "Fees (AED 2,100 / AED 4,200 with VAT)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "uae.vat_rate",
+   "title": "VAT on trustee (service partner) fees",
+   "value": 0.05,
+   "unit": "share of the service partner fee",
+   "applies_to": "service partner (trustee) fees listed by DLD with '+ VAT'; DLD's own registration fees are listed without VAT",
+   "effective_from": null,
+   "effective_from_basis": "rate shown by the DLD pages' own totals (4,000 → 4,200; 2,000 → 2,100; 55 → 2.75 VAT); in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_sale_mortgaged",
+     "where": "Fees"
+    },
+    {
+     "id": "dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.mortgage_registration_fee",
+   "title": "Fee for registering a mortgage",
+   "value": 0.0025,
+   "unit": "share of the mortgage (debt) value",
+   "formula": "0.0025 × loan amount",
+   "applies_to": "registering a mortgage on a completed or an off-plan property",
+   "payer": "Unless agreed otherwise, the person to whom the rights are transferred (ECR 30/2013, art. 3(5)); the loan agreement decides who bears it.",
+   "effective_from": "2013-09-18",
+   "effective_from_basis": "date of issue of ECR 30/2013; in force on publication",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr30_2013",
+     "where": "Schedule, item 10; art. 3(5)"
+    },
+    {
+     "id": "dld_mortgage",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.trustee_fee_mortgage",
+   "title": "Trustee (service partner) fee on a mortgage registration",
+   "value": {
+    "completed": 4000,
+    "off_plan": 5000
+   },
+   "unit": "AED per mortgage, before VAT",
+   "formula": "4,000 (completed property) or 5,000 (provisional, Oqood) plus VAT; for a completed property the fee is not charged when the mortgage is registered on the same day as the sale",
+   "applies_to": "mortgage registrations through a trustee office",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the pages; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_mortgage",
+     "where": "Fees, Service partners fees"
+    },
+    {
+     "id": "dld_sale_mortgaged",
+     "where": "Fees, Note (exemption when registered on the same day)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dld.mortgage_release_fee",
+   "title": "Fee for discharging (releasing) a mortgage",
+   "value": 1000,
+   "unit": "AED per mortgage",
+   "applies_to": "removing a mortgage from the register, for example when a mortgaged home is sold",
+   "effective_from": "2013-09-18",
+   "effective_from_basis": "date of issue of ECR 30/2013; in force on publication",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr30_2013",
+     "where": "Schedule, item 13"
+    },
+    {
+     "id": "dld_sale_mortgaged",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The DLD page for selling a mortgaged property lists AED 1,000 and also 'AED 1,290 fee for the mortgage release procedure' and 'AED 315 fee for the registrar to release the mortgage'. The page does not say how these lines relate; both are recorded and the legal fee of the schedule is the value. Not used by purchase_costs().",
+   "topic": "purchase",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.ltv",
+   "title": "Maximum loan-to-value ratio, version 2 (current)",
+   "value": [
+    {
+     "buyer": "uae_national",
+     "home": "first",
+     "property_value_lte": 5000000,
+     "ltv_max": 0.85
+    },
+    {
+     "buyer": "uae_national",
+     "home": "first",
+     "property_value_gt": 5000000,
+     "ltv_max": 0.75
+    },
+    {
+     "buyer": "uae_national",
+     "home": "second_or_investment",
+     "ltv_max": 0.65
+    },
+    {
+     "buyer": "expatriate",
+     "home": "first",
+     "property_value_lt": 5000000,
+     "ltv_max": 0.8
+    },
+    {
+     "buyer": "expatriate",
+     "home": "first",
+     "property_value_gt": 5000000,
+     "ltv_max": 0.7
+    },
+    {
+     "buyer": "expatriate",
+     "home": "second_or_investment",
+     "ltv_max": 0.6
+    },
+    {
+     "buyer": "any",
+     "home": "off_plan",
+     "ltv_max": 0.5
+    }
+   ],
+   "unit": "share of the appraised value of the property",
+   "applies_to": "mortgage loans by banks, finance companies and other financial institutions in the UAE. 'first' is the first house / owner occupier (one property per borrower); 'off_plan' applies regardless of purpose, value or category of purchaser.",
+   "effective_from": "2020-04-08",
+   "effective_from_basis": "date of the consolidated version 2, which carries the amendment by Board Resolution 31/2/2020; the Rulebook does not state the resolution's own commencement date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 2. Loan to Value Ratio (LTV)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "For an expatriate's first home the text says 'less than AED 5 million' (80%) and 'more than AED 5 million' (70%); a value of exactly AED 5,000,000 is covered by neither. max_loan() applies the lower cap (70%) to it and says so in its result. GCC nationals: the Regulations name UAE nationals and expatriates only.",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.ltv",
+   "title": "Maximum loan-to-value ratio, version 1 (as first issued)",
+   "value": [
+    {
+     "buyer": "uae_national",
+     "home": "first",
+     "property_value_lte": 5000000,
+     "ltv_max": 0.8
+    },
+    {
+     "buyer": "uae_national",
+     "home": "first",
+     "property_value_gt": 5000000,
+     "ltv_max": 0.7
+    },
+    {
+     "buyer": "uae_national",
+     "home": "second_or_investment",
+     "ltv_max": 0.65
+    },
+    {
+     "buyer": "expatriate",
+     "home": "first",
+     "property_value_lt": 5000000,
+     "ltv_max": 0.75
+    },
+    {
+     "buyer": "expatriate",
+     "home": "first",
+     "property_value_gt": 5000000,
+     "ltv_max": 0.65
+    },
+    {
+     "buyer": "expatriate",
+     "home": "second_or_investment",
+     "ltv_max": 0.6
+    },
+    {
+     "buyer": "any",
+     "home": "off_plan",
+     "ltv_max": 0.5
+    }
+   ],
+   "unit": "share of the appraised value of the property",
+   "applies_to": "as version 2. Version 1 also allowed up to 85% for a UAE national's guaranteed loan under a local housing programme, for a property of AED 5 million or less.",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013",
+   "effective_to": "2020-04-07",
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs_v1",
+     "where": "Article (3), 2. Loan to Value Ratio (LTV); 4. Maximum Financing Amount"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": "2020-04-08",
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.tenor_max",
+   "title": "Maximum term of a mortgage loan",
+   "value": 25,
+   "unit": "years",
+   "applies_to": "all mortgage loans",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013; unchanged in version 2",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 3. Maximum Term of Loan"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.max_age_at_last_payment",
+   "title": "Maximum age at the last repayment",
+   "value": null,
+   "unit": "years",
+   "applies_to": "all mortgage loans",
+   "effective_from": "2020-04-08",
+   "effective_from_basis": "consolidated version 2",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 3. Maximum Term of Loan"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Version 2 leaves the age to each lender's risk management and lending policies. Version 1 (2013) set 70 years for UAE nationals and 65 for expatriates (70 if self-employed).",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.dbr_max",
+   "title": "Maximum debt burden ratio",
+   "value": 0.5,
+   "unit": "share of gross salary and regular income",
+   "formula": "all monthly debt repayments ≤ 0.5 × gross monthly income; tested at 2 to 4 percentage points above the loan's current rate",
+   "applies_to": "all mortgage loans; the 50% cap itself comes from the Regulations Regarding Bank Loans and Other Services Offered to Individual Customers",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 1. Debt Burden Ratio (DBR)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "For an investment property at least two months' rent are deducted from the income used. Past the expected retirement age, the balance must be serviceable at a DBR of 50% of post-retirement income.",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.dbr_stress_test",
+   "title": "Stress test on the debt burden ratio",
+   "value": {
+    "min_pp": 2,
+    "max_pp": 4
+   },
+   "unit": "percentage points above the current rate on the loan",
+   "applies_to": "all mortgage loans, depending on where rates are in the cycle",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 1. Debt Burden Ratio (DBR)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.income_multiple_max",
+   "title": "Maximum loan as a multiple of annual income",
+   "value": {
+    "uae_national": 8,
+    "expatriate": 7
+   },
+   "unit": "years of annual income",
+   "applies_to": "all mortgage loans",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 4. Maximum Financing Amount"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.interest_only_max",
+   "title": "Longest period without repayment of principal",
+   "value": 5,
+   "unit": "years from the first drawdown",
+   "applies_to": "investment loans only",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (3), 6. Interest Only Period"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.down_payment_source",
+   "title": "Down payment from the borrower's own resources",
+   "value": true,
+   "unit": "rule",
+   "formula": "the down payment may not come from other borrowing, including personal loans or credit cards",
+   "applies_to": "all mortgage loans",
+   "effective_from": "2013-12-28",
+   "effective_from_basis": "effective date stated by the CBUAE Rulebook for Circular 31/2013",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_mortgage_regs",
+     "where": "Article (2), 4. Appropriate Loan to Value Ratio (LTV)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.early_settlement_fee_cap",
+   "title": "Cap on the early (or partial) settlement fee of a home loan",
+   "value": {
+    "rate": 0.01,
+    "max_aed": 10000
+   },
+   "unit": "share of the outstanding balance, capped in AED",
+   "formula": "min(0.01 × outstanding balance, 10,000)",
+   "applies_to": "home loans by banks and finance companies; the same cap applies to partial settlement",
+   "effective_from": "2019-10-08",
+   "effective_from_basis": "effective date of Notice 3986/2019 stated by the CBUAE Rulebook",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_fee_caps",
+     "where": "Appendix 2, Home Loans, items 35 and 41"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "cbuae.home_loan_fee_caps",
+   "title": "Other caps on home-loan fees",
+   "value": {
+    "late_payment_max": 700,
+    "liability_letter": 85,
+    "other_certificate": 75,
+    "non_standard_statement": 100,
+    "property_swap_admin_max": 1320,
+    "noc": 150,
+    "clearance_letter": 95,
+    "other_letters": 90
+   },
+   "unit": "AED",
+   "applies_to": "home loans by banks and finance companies; property_swap_admin_max includes the valuation",
+   "effective_from": "2019-10-08",
+   "effective_from_basis": "effective date of Notice 3986/2019 stated by the CBUAE Rulebook (the notice that sets the current Appendix 2)",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "cbuae_fee_caps",
+     "where": "Appendix 2, Home Loans, items 34 to 43"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "mortgage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "rent.increase_cap",
+   "title": "Maximum rent increase when a lease is renewed",
+   "value": [
+    {
+     "gap_max": 10,
+     "max_increase": 0
+    },
+    {
+     "gap_min": 11,
+     "gap_max": 20,
+     "max_increase": 5
+    },
+    {
+     "gap_min": 21,
+     "gap_max": 30,
+     "max_increase": 10
+    },
+    {
+     "gap_min": 31,
+     "gap_max": 40,
+     "max_increase": 15
+    },
+    {
+     "gap_gt": 40,
+     "max_increase": 20
+    }
+   ],
+   "unit": "gap and increase in percent; the increase is a percent of the current rent",
+   "formula": "gap = (average rent of similar units − current rent) / average rent × 100; the band of the gap gives the maximum increase",
+   "applies_to": "renewal of lease contracts by all landlords in Dubai, private or public, including special development zones and free zones such as the DIFC (art. 2). The average rent of similar units is the one in the Rent Index of the Emirate of Dubai approved by RERA (art. 3), today the DLD Rental Index calculator.",
+   "effective_from": "2013-12-18",
+   "effective_from_basis": "in force on the day of issue (art. 4)",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "decree43_2013",
+     "where": "Articles (1) to (4)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The decree states the bands in whole percents (up to 10%; 11% to 20%; 21% to 30%; 31% to 40%; more than 40%). For a gap that falls between two bands, such as 10.5%, max_rent_increase() uses the lower band: a gap above 10 and up to 20 gives 5%, above 20 and up to 30 gives 10%, and so on. A rent at or above the average gives no increase. The index value itself comes only from the official DLD calculator; this library does not estimate it.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "rent.change_notice",
+   "title": "Notice before changing the terms of a lease, including the rent",
+   "value": 90,
+   "unit": "days before the lease expires",
+   "applies_to": "either party that wishes to amend any term of a lease contract at renewal, unless the parties agreed otherwise",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 14 of Law No. 26 of 2007; in force on publication in the Official Gazette",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law33_2008",
+     "where": "art. 14 of Law No. 26 of 2007 as replaced"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Before the amendment, art. 14 of Law No. 26 of 2007 asked for the same 90 days' notice for not renewing or amending.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "rent.eviction_notice",
+   "title": "Notice of eviction at the end of a lease",
+   "value": 12,
+   "unit": "months before the date of eviction",
+   "applies_to": "eviction on expiry for the grounds of art. 25(2): demolition or reconstruction, renovation or maintenance that cannot be done with the tenant in place, the owner's own use or use by a first-degree relative, or sale; served through a notary public or by registered mail",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 25; in force on publication in the Official Gazette",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law33_2008",
+     "where": "art. 25(2) of Law No. 26 of 2007 as replaced"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "After retaking a residential home for own use, the landlord may not let it to a third party for at least 2 years (3 years for non-residential property), art. 26.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "ejari.registration_fee",
+   "title": "Fee for registering or renewing a tenancy contract (Ejari)",
+   "value": {
+    "online": {
+     "registration": 100,
+     "knowledge": 10,
+     "innovation": 10,
+     "service_partner": 55,
+     "vat": 2.75,
+     "total": 177.75
+    },
+    "trustee_centre": {
+     "registration": 100,
+     "knowledge": 10,
+     "innovation": 10,
+     "service_partner": 95,
+     "vat": 4.75,
+     "total": 220
+    }
+   },
+   "unit": "AED per contract",
+   "applies_to": "online: through the Dubai REST app or the DLD website; trustee_centre: at a Real Estate Services Trustee centre",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "For a trustee centre the page gives the service partners' fee as 'AED 95 + VAT' and the total as AED 220; the parts add up to 219.75. The total is the page's own figure.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "golden_visa.property_threshold",
+   "title": "Minimum property value for a real estate investor's golden residence permit",
+   "value": 2000000,
+   "unit": "AED",
+   "applies_to": "one or more properties in Dubai wholly owned in the applicant's name. DLD: purchase value at the time of purchase equal to or more than AED 2 million. GDRFA: total value of one or more properties of at least AED 2 million, certified by a DLD property status certificate (a valuation by a DLD-licensed office may be accepted).",
+   "conditions": {
+    "several_properties": "allowed: the values are added (DLD, GDRFA)",
+    "mortgaged": "allowed (DLD, GDRFA); DLD asks for a no-objection letter from the bank that states the paid amount and the balance",
+    "joint_ownership": "the applicant's own share must be worth at least AED 2 million (GDRFA)",
+    "lien": "a lien is placed on the property for the life of the permit (GDRFA)",
+    "in_uae": "the applicant must be inside the UAE (DLD)"
+   },
+   "effective_from": null,
+   "effective_from_basis": "not stated on the pages; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_golden_visa",
+     "where": "description and Terms"
+    },
+    {
+     "id": "gdrfa_golden_visa",
+     "where": "Real Estate Investment"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "see_also": "https://taza.ae/golden-visa/",
+   "note": "The DLD page's description also says that for a mortgaged property a bank letter 'indicating AED 2 million paid amount' is needed, while its Terms ask only for a letter stating the paid amount and the balance; ask DLD which applies to a given case. Off-plan property is not addressed on either page.",
+   "topic": "golden_visa",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "golden_visa.validity",
+   "title": "Validity of the real estate investor's golden residence permit",
+   "value": 10,
+   "unit": "years, renewable",
+   "applies_to": "permits issued in Dubai through DLD and GDRFA Dubai",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the pages; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_golden_visa",
+     "where": "description"
+    },
+    {
+     "id": "gdrfa_golden_visa",
+     "where": "description"
+    },
+    {
+     "id": "uae_golden_visa",
+     "where": "categories table"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The federal portal u.ae lists '5 years (real estate investments)' in its category table, while the Dubai pages of DLD and GDRFA, the issuing bodies, say 10 years. The value follows the issuing bodies.",
+   "topic": "golden_visa",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "golden_visa.fees",
+   "title": "Fees for the investor's 10-year permit through DLD",
+   "value": {
+    "medical_examination": 700,
+    "emirates_id_10y": 1153,
+    "residency_permit_10y": 2856.75,
+    "dld_fee": 4020,
+    "administrative": 1155,
+    "total": 9884.75,
+    "family_member_permit_10y": 5774.5,
+    "family_file_opening": 318.75,
+    "per_sponsored_person": 100
+   },
+   "unit": "AED",
+   "applies_to": "applications for the real estate investor's golden residence permit through DLD's accredited centres; family lines apply to each sponsored spouse, child or parent",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_golden_visa",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "golden_visa",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dewa.electricity_slabs",
+   "title": "Electricity slab tariff, residential and commercial",
+   "value": [
+    {
+     "up_to_kwh": 2000,
+     "aed_per_kwh": 0.23
+    },
+    {
+     "up_to_kwh": 4000,
+     "aed_per_kwh": 0.28
+    },
+    {
+     "up_to_kwh": 6000,
+     "aed_per_kwh": 0.32
+    },
+    {
+     "up_to_kwh": null,
+     "aed_per_kwh": 0.38
+    }
+   ],
+   "unit": "AED per kWh, charged band by band on the month's consumption (the first 2,000 kWh at 0.23, the next 2,000 at 0.28, and so on)",
+   "applies_to": "residential and commercial electricity accounts of DEWA (industrial accounts have two slabs: 0.23 up to 10,000 kWh and 0.38 above)",
+   "effective_from": "2011-01-01",
+   "effective_from_basis": "every archived copy of the page since October 2019 shows these four slabs (in fils until 2025: 23, 28, 32, 38); the October 2019 copy dates the tariff decision of the Supreme Council of Energy to 1 January 2011",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Electricity Tariff, Residential/Commercial"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copy of 24 October 2019, first paragraph and slab table"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's own calculator charges 2,500 kWh as 2,000 × 0.23 + 500 × 0.28 = AED 600.00 before fuel surcharge and VAT (checked by hand on 13 December 2026).",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_fuel_surcharge",
+   "title": "Fuel surcharge on electricity",
+   "value": 0.065,
+   "unit": "AED per kWh (6.5 fils)",
+   "applies_to": "every kWh, on top of the slab tariff",
+   "effective_from": "2019-10-01",
+   "effective_from_basis": "the earliest archived copy of the tariff page (24 October 2019) gives this value for October 2019; the page says a fuel surcharge has applied since 1 January 2011 but older values are not on it",
+   "effective_to": "2021-01-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of October 2019 to October 2020"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Last seen on the copy for October 2020; the next copy is for January 2021. The month of change in between is not on any archived copy. Month by month: tables/dewa_fuel_surcharge.csv.",
+   "topic": "electricity",
+   "_until": "2021-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_fuel_surcharge",
+   "title": "Fuel surcharge on electricity",
+   "value": 0.05,
+   "unit": "AED per kWh (5 fils)",
+   "applies_to": "every kWh, on top of the slab tariff",
+   "effective_from": "2021-01-01",
+   "effective_from_basis": "first archived copy that shows it is labelled January 2021 (no copy for November and December 2020)",
+   "effective_to": "2022-08-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of January 2021 to July 2022"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Last seen for July 2022; the copy for August 2022 shows 6.0 fils.",
+   "topic": "electricity",
+   "_until": "2022-08-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_fuel_surcharge",
+   "title": "Fuel surcharge on electricity",
+   "value": 0.06,
+   "unit": "AED per kWh (6 fils)",
+   "applies_to": "every kWh, on top of the slab tariff",
+   "effective_from": "2022-08-01",
+   "effective_from_basis": "first archived copy that shows it is labelled August 2022; the copy for July 2022 still shows 5.0 fils",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Fuel Surcharge - December 2026"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of August 2022 to December 2026"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The surcharge is published month by month. It has been 6 fils (AED 0.060) on every archived month from August 2022 to December 2026. Calculators that still use 6.5 fils show the 2019–2020 value.",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_meter_service_charge",
+   "title": "Meter service charge, electricity",
+   "value": {
+    "type_1": 5,
+    "type_2": 6,
+    "type_3": 35
+   },
+   "unit": "AED per meter for each monthly bill, by meter type (the page gives the figures by meter type, without a unit or period)",
+   "applies_to": "each electricity meter; the page does not say which meters are type 1, 2 or 3",
+   "effective_from": "2025-05-23",
+   "effective_from_basis": "in force by this date: the earliest archived copy of the tariff page that lists the charge is of 23 May 2025; the copy of 20 January 2025 does not list it",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Electricity Tariff, Meter Service Charge"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copy of 23 May 2025"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's tariff calculator leaves this charge out. We read the figures as AED a month because DEWA bills monthly; the page itself does not say so. dewa_bill() adds it only when asked (include_meter_charges=True), using type 1 unless told otherwise.",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.vat",
+   "title": "VAT on DEWA electricity and water charges",
+   "value": 0.05,
+   "unit": "share of the slab, fuel surcharge and meter charges",
+   "applies_to": "electricity and water charges on the DEWA bill",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked ('Note: 5% VAT is applicable on these tariffs'); UAE VAT began on 1 January 2018",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "note under each tariff table"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's calculator works out VAT separately for electricity and for water, each rounded to fils (half up).",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_slabs",
+   "title": "Water slab tariff, residential (imperial gallons)",
+   "value": [
+    {
+     "up_to": 6000,
+     "aed_per_unit": 0.035
+    },
+    {
+     "up_to": 12000,
+     "aed_per_unit": 0.04
+    },
+    {
+     "up_to": null,
+     "aed_per_unit": 0.046
+    }
+   ],
+   "unit": "AED per imperial gallon (3.5, 4.0 and 4.6 fils), band by band on the month's consumption in imperial gallons",
+   "measure": "imperial_gallon",
+   "applies_to": "residential water accounts of DEWA (commercial and industrial: the same prices with bands of 10,000 and 20,000 gallons)",
+   "effective_from": "2011-01-01",
+   "effective_from_basis": "every archived copy from October 2019 to January 2025 shows these slabs; the October 2019 copy dates the tariff decision to 1 January 2011",
+   "effective_to": "2025-03-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Water Tariff, Residential, copies of October 2019 to January 2025"
+    },
+    {
+     "id": "dewa_m3_news",
+     "where": "whole notice"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Replaced by the same prices per cubic metre from the March 2025 billing cycle.",
+   "topic": "water",
+   "_until": "2025-03-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_slabs",
+   "title": "Water slab tariff, residential (cubic metres)",
+   "value": [
+    {
+     "up_to": 27,
+     "aed_per_unit": 7.7
+    },
+    {
+     "up_to": 54,
+     "aed_per_unit": 8.8
+    },
+    {
+     "up_to": null,
+     "aed_per_unit": 10.12
+    }
+   ],
+   "unit": "AED per cubic metre, band by band on the month's consumption in m³ (the first 27 m³ at 7.70, the next 27 at 8.80, the rest at 10.12)",
+   "measure": "m3",
+   "applies_to": "residential water accounts of DEWA (commercial and industrial: the same prices with bands at 45 and 91 m³)",
+   "effective_from": "2025-03-01",
+   "effective_from_basis": "DEWA moved water to the cubic metre 'starting from the March 2025 billing cycle' (news of 9 February 2025)",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Water Tariff, Residential"
+    },
+    {
+     "id": "dewa_m3_news",
+     "where": "title and first paragraph"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's calculator charges 30 m³ as 27 × 7.70 + 3 × 8.80 = AED 234.30 before fuel surcharge and VAT (checked by hand on 13 December 2026). 7.70 = 0.035 × 220, so the price per litre is unchanged; the band edges of 27 and 54 m³ are about 6,000 and 12,000 gallons.",
+   "topic": "water",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 0.006,
+   "unit": "AED per imperial gallon (0.6 fils)",
+   "measure": "imperial_gallon",
+   "applies_to": "every gallon, on top of the slab tariff",
+   "effective_from": "2019-10-01",
+   "effective_from_basis": "earliest archived copy (October 2019)",
+   "effective_to": "2021-01-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of October 2019 to October 2020"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Changes at the same time as the electricity surcharge on every archived copy.",
+   "topic": "water",
+   "_until": "2021-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 0.004,
+   "unit": "AED per imperial gallon (0.4 fils)",
+   "measure": "imperial_gallon",
+   "applies_to": "every gallon, on top of the slab tariff",
+   "effective_from": "2021-01-01",
+   "effective_from_basis": "first archived copy that shows it is labelled January 2021",
+   "effective_to": "2022-08-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of January 2021 to July 2022"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "water",
+   "_until": "2022-08-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 0.005,
+   "unit": "AED per imperial gallon (0.5 fils)",
+   "measure": "imperial_gallon",
+   "applies_to": "every gallon, on top of the slab tariff",
+   "effective_from": "2022-08-01",
+   "effective_from_basis": "first archived copy that shows it is labelled August 2022",
+   "effective_to": "2025-03-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of August 2022 to January 2025"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "water",
+   "_until": "2025-03-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 1.1,
+   "unit": "AED per cubic metre",
+   "measure": "m3",
+   "applies_to": "every cubic metre, on top of the slab tariff",
+   "effective_from": "2025-03-01",
+   "effective_from_basis": "the unit changed with the March 2025 billing cycle; the first archived copy in cubic metres (May 2025) shows AED 1.100/m³, which is 0.5 fils × 220",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Fuel Surcharge - December 2026, Water"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copies of May 2025 to December 2026"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "water",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_meter_service_charge",
+   "title": "Meter service charge, water",
+   "value": {
+    "type_1": 5,
+    "type_2": 7
+   },
+   "unit": "AED per meter for each monthly bill, by meter type (the page gives the figures by meter type, without a unit or period)",
+   "applies_to": "each water meter; the page does not say which meters are type 1 or 2",
+   "effective_from": "2025-05-23",
+   "effective_from_basis": "in force by this date: earliest archived copy that lists it (23 May 2025); the copy of 20 January 2025 does not",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Water Tariff, Meter Service Charge"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copy of 23 May 2025"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Left out of DEWA's calculator, and of dewa_bill() unless include_meter_charges=True.",
+   "topic": "water",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.01,
+    "private_network_dm": 0.01,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used, by how the unit is connected: to the public sewerage network, to a private network run by Dubai Municipality, or to a private network run by another entity",
+   "applies_to": "the occupant (owner, tenant or usufruct holder) of every real property unit connected to DEWA's water network or to a sewerage network, including special development zones and free zones such as the DIFC; not units occupied by UAE nationals (art. 2)",
+   "effective_from": "2015-03-01",
+   "effective_from_basis": "in force on 1 March 2015 (art. 10)",
+   "effective_to": "2025-01-01",
+   "sources": [
+    {
+     "id": "decree1_2015",
+     "where": "Articles (2), (3), (6) and (10)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Article 6: DEWA collects the fee in the manner Dubai Municipality sets.",
+   "topic": "sewerage",
+   "_until": "2025-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.015,
+    "private_network_dm": 0.015,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used",
+   "applies_to": "as in Decree No. 1 of 2015, which stays in force apart from the two amended amounts",
+   "effective_from": "2025-01-01",
+   "effective_from_basis": "Decree No. 47 of 2024, art. 1: 1.5 fils from 1 January 2025 to 31 December 2025",
+   "effective_to": "2026-01-01",
+   "sources": [
+    {
+     "id": "decree47_2024",
+     "where": "Article (1)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Decree 47/2024 amends items 1 and 2 of art. 3 of Decree 1/2015 (public network and private networks run by Dubai Municipality); item 3 (0.5 fils for private networks run by others) is unchanged.",
+   "topic": "sewerage",
+   "_until": "2026-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.02,
+    "private_network_dm": 0.02,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used",
+   "applies_to": "as in Decree No. 1 of 2015",
+   "effective_from": "2026-01-01",
+   "effective_from_basis": "Decree No. 47 of 2024, art. 1: 2.0 fils from 1 January 2026 to 31 December 2026",
+   "effective_to": "2027-01-01",
+   "sources": [
+    {
+     "id": "decree47_2024",
+     "where": "Article (1)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "sewerage",
+   "_until": "2027-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.028,
+    "private_network_dm": 0.028,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used",
+   "applies_to": "as in Decree No. 1 of 2015",
+   "effective_from": "2027-01-01",
+   "effective_from_basis": "Decree No. 47 of 2024, art. 1: 2.8 fils from 1 January 2027, with no end date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "decree47_2024",
+     "where": "Article (1)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Scheduled by decree. The 'checked' date is when we read the decree, before this step started.",
+   "topic": "sewerage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_gallon",
+   "title": "Gallons in a cubic metre, for the sewerage fee",
+   "value": 219.969,
+   "unit": "imperial gallons per cubic metre (1 imperial gallon = 4.54609 litres)",
+   "applies_to": "converting DEWA water readings in m³ to the gallons of the sewerage decrees",
+   "effective_from": null,
+   "effective_from_basis": "a definition, not a rule: the decrees say 'gallon'; DEWA measured water in imperial gallons until the March 2025 billing cycle",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "decree1_2015",
+     "where": "Article (3)"
+    },
+    {
+     "id": "dewa_m3_news",
+     "where": "whole notice"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "None of the pages we read says how DEWA converts m³ bills into gallons for this fee. At 219.969 gallons a cubic metre the 2026 fee is about AED 4.40 per m³, more than half the price of the first water slab (AED 7.70).",
+   "topic": "sewerage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.housing_fee",
+   "title": "Housing fee",
+   "value": 0.05,
+   "unit": "share of the yearly rent; DEWA adds one twelfth of it to each monthly bill",
+   "applies_to": "tenants in Dubai, on the yearly rent of the registered tenancy contract (u.ae). Dubai Municipality also bills owned units on a rental value and lets residents apply to amend the fee on leased or owned units (DM services page); how the rental value of an owned home is set is not on the pages we read.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; neither page gives a start date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "uae_leasing",
+     "where": "Registering lease agreements (Dubai)"
+    },
+    {
+     "id": "dm_services",
+     "where": "Adjust Housing Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Example: rent AED 55,000 a year → 55,000 × 5% = 2,750 a year → AED 229.17 a month. UAE nationals are widely reported to be exempt, but neither official page we read says so, so housing_fee() does not assume it.",
+   "topic": "housing_fee",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "salik.toll",
+   "title": "Toll per gate crossing, by time and day",
+   "value": {
+    "mon_sat": [
+     {
+      "from": "06:00",
+      "to": "10:00",
+      "band": "peak",
+      "aed": 6
+     },
+     {
+      "from": "10:00",
+      "to": "16:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "16:00",
+      "to": "20:00",
+      "band": "peak",
+      "aed": 6
+     },
+     {
+      "from": "20:00",
+      "to": "01:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "01:00",
+      "to": "06:00",
+      "band": "off_peak",
+      "aed": 0
+     }
+    ],
+    "sunday": [
+     {
+      "from": "06:00",
+      "to": "10:00",
+      "band": "peak",
+      "aed": 4
+     },
+     {
+      "from": "10:00",
+      "to": "16:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "16:00",
+      "to": "20:00",
+      "band": "peak",
+      "aed": 4
+     },
+     {
+      "from": "20:00",
+      "to": "01:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "01:00",
+      "to": "06:00",
+      "band": "off_peak",
+      "aed": 0
+     }
+    ],
+    "ramadan_mon_sat": [
+     {
+      "from": "07:00",
+      "to": "09:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "09:00",
+      "to": "17:00",
+      "band": "peak",
+      "aed": 6
+     },
+     {
+      "from": "17:00",
+      "to": "02:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "02:00",
+      "to": "07:00",
+      "band": "off_peak",
+      "aed": 0
+     }
+    ],
+    "ramadan_sunday": [
+     {
+      "from": "07:00",
+      "to": "09:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "09:00",
+      "to": "17:00",
+      "band": "peak",
+      "aed": 4
+     },
+     {
+      "from": "17:00",
+      "to": "02:00",
+      "band": "low_peak",
+      "aed": 4
+     },
+     {
+      "from": "02:00",
+      "to": "07:00",
+      "band": "off_peak",
+      "aed": 0
+     }
+    ]
+   },
+   "unit": "AED per crossing of one gate, before VAT; 'from' is included, 'to' is not",
+   "applies_to": "every vehicle crossing a Salik gate, electric vehicles included. The Sunday rates do not apply on public holidays and public events that fall on a Sunday.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; the page gives no start date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "salik_rates",
+     "where": "Variable Toll Rates table"
+    },
+    {
+     "id": "salik_faq",
+     "where": "Tolls & Charges"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The page does not say which rates apply on a Sunday that is a public holiday or event day; salik_toll() then uses the Monday-to-Saturday rates. Before VAT the toll at a peak is AED 6, with VAT AED 6.30.",
+   "topic": "salik",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "salik.vat",
+   "title": "VAT on Salik tolls",
+   "value": 0.05,
+   "unit": "share of the toll",
+   "applies_to": "all toll transactions",
+   "effective_from": "2026-06-01",
+   "effective_from_basis": "'With effect from 1 June 2026, a 5% Value Added Tax (VAT) will apply to all toll transactions'",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "salik_rates",
+     "where": "note under the table"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "salik",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "salik.paired_gates",
+   "title": "Gate pairs charged once within an hour",
+   "value": [
+    [
+     "Al Mamzar North",
+     "Al Mamzar South"
+    ],
+    [
+     "Al Safa North",
+     "Al Safa South"
+    ]
+   ],
+   "unit": "pairs of gates",
+   "applies_to": "a vehicle that passes both gates of a pair in one direction within one hour pays once, at the rate of its first crossing. Turning back through the gate on the opposite side of the road is charged again. Al Mamzar and the Airport Tunnel are separate gates.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "salik_faq",
+     "where": "Tolls & Charges: multiple gate crossings, Al Mamzar, Al Safa"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "salik",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "salik.gates",
+   "title": "Salik toll gates",
+   "value": [
+    "Al Barsha",
+    "Al Garhoud Bridge",
+    "Business Bay Crossing",
+    "Al Maktoum Bridge",
+    "Al Mamzar South",
+    "Al Mamzar North",
+    "Al Safa South",
+    "Al Safa North",
+    "Airport Tunnel",
+    "Jebel Ali"
+   ],
+   "unit": "gate names as Salik writes them; positions in tables/salik_gates.csv",
+   "applies_to": "the ten gates on Salik's toll locations page",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "salik_gates",
+     "where": "Toll Locations list and map"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "salik",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "parkin.zone_code",
+   "title": "What a parking zone code means",
+   "value": {
+    "pattern": "^(\\d{3})([A-Z]{1,2})$",
+    "number": "Dubai Municipality community number",
+    "letters": "tariff zone (A, B, C, D ... ; a final P marks premium)"
+   },
+   "unit": "code format",
+   "applies_to": "public paid parking zones operated by Parkin",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "parkin_zones",
+     "where": "SMS Guide: '<Plate No.> <Zone No.> <Duration>', example 'A00000 123A'"
+    },
+    {
+     "id": "rta_parking_spaces",
+     "where": "columns community_num and parking_area ('AREA 123' for community 123)"
+    },
+    {
+     "id": "dm_communities",
+     "where": "COMM_NUM, CNAME_E, CNAME_A"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "No official page states the rule in one sentence. It is read from RTA's own open dataset, which lists every paid parking area as 'AREA n' under the community whose Dubai Municipality number is n (83 of 83 areas), and from Parkin's SMS format, where the zone number comes before the letter. Parkin's zone tables give some letters only for named places (E, I, J, K, L for JLT; Q for International City; N for Al Qouz Ind. Second), so a code like 365N is read as community 365 (Al Qouz Ind. Second) with tariff N.",
+   "topic": "parking",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "parkin.charging_hours",
+   "title": "Paid hours and peak hours of public parking",
+   "value": {
+    "days": "Monday to Saturday",
+    "paid": [
+     "08:00",
+     "22:00"
+    ],
+    "peak": [
+     [
+      "08:00",
+      "10:00"
+     ],
+     [
+      "16:00",
+      "20:00"
+     ]
+    ],
+    "non_peak": [
+     [
+      "10:00",
+      "16:00"
+     ],
+     [
+      "20:00",
+      "22:00"
+     ]
+    ],
+    "free": "22:00 to 08:00, and all day on Sundays and public holidays"
+   },
+   "unit": "local time",
+   "applies_to": "standard and premium zones; some zones keep other hours (24 hours every day for M, MP, N, V and W; 08:00 to midnight for Q; 08:00 to 23:59 every day for GP in Business Bay): see tables/parking_tariffs.csv",
+   "effective_from": "2025-04-04",
+   "effective_from_basis": "'Effective April 4, 2025, Dubai parking rates will be adjusted to a new variable tariff system'; event tariffs from 17 February 2025",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "parkin_variable",
+     "where": "What does this mean for you?"
+    },
+    {
+     "id": "parkin_zones",
+     "where": "Parking Working Timing"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "parking",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "parkin.premium_peak_hour",
+   "title": "Premium parking at peak hours, first hour",
+   "value": 6,
+   "unit": "AED for the first hour, before VAT (Parkin's zone tables show AED 6.30)",
+   "applies_to": "premium spaces (zone letters ending in P) in Downtown Dubai, Business Bay, Deira, Jumeirah and other high-demand areas, 08:00 to 10:00 and 16:00 to 20:00",
+   "effective_from": "2025-04-04",
+   "effective_from_basis": "start of the variable tariff",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "parkin_variable",
+     "where": "Premium parking"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "parking",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "parkin.zone_tariffs",
+   "title": "Fares by zone letter and duration",
+   "value": "tables/parking_tariffs.csv",
+   "unit": "AED per ticket for the duration, non-peak and peak, as Parkin shows them",
+   "applies_to": "31 zone tables on Parkin's 'Parking zones info' page: AP, A, BP, B, CP, C, DP, D, E, F, GP (two areas), G, H, I, J, K, L, M, MP, N, Q, S, T, V, WP, W, X",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "parkin_zones",
+     "where": "Parking zones info"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The fares on the page are the round tariffs times 1.05 (AED 4 → 4.20, AED 6 → 6.30), so we read them as including 5% VAT; the page's multi-storey table says 'AED 5 + 5% VAT'. Two figures look like typing slips on the page and are kept as shown: zone Q, 4 hours, 12.5 (the pattern gives 12.60) and zone X, 4 hours non-peak, 16.6 (16.80). Only durations listed on the page are in the table; parking_fee() does not guess the others.",
+   "topic": "parking",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "parkin.sms_charge",
+   "title": "Charge per SMS sent to pay for parking",
+   "value": 0.3,
+   "unit": "AED per SMS (30 fils), charged by the telecom operator on top of the parking fee",
+   "applies_to": "paying by SMS to 7275",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "parkin_zones",
+     "where": "SMS Guide, Important Notes"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "parking",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "rsb.district_cooling_tariff_basis",
+   "title": "What a district cooling tariff may be based on",
+   "value": [
+    "contracted cooling capacity",
+    "cooling energy consumed",
+    "any other basis approved by the Regulatory and Supervisory Bureau (RSB)"
+   ],
+   "unit": "list",
+   "applies_to": "district cooling services provided to customers in the Emirate of Dubai",
+   "effective_from": null,
+   "effective_from_basis": "Executive Council Resolution No. 6 of 2021, issued on 4 March 2021, in force on its publication in the Official Gazette",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr6_2021",
+     "where": "Article (11)(a)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "district_cooling",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "rsb.district_cooling_bill_items",
+   "title": "What a district cooling bill must show",
+   "value": [
+    "contracted cooling capacity",
+    "contracted cooling capacity unit rate in AED",
+    "volume of consumption",
+    "consumption unit rate in AED",
+    "billing service charges in AED",
+    "any other details set by the RSB"
+   ],
+   "unit": "list",
+   "applies_to": "every district cooling bill in Dubai",
+   "effective_from": null,
+   "effective_from_basis": "as above",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr6_2021",
+     "where": "Article (11)(b)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "A monthly chiller bill is therefore capacity × capacity rate (a fixed part, paid even when the flat is empty) + consumption × consumption rate + billing charges. Whether the tenant or the owner pays the capacity part depends on the building and the lease ('chiller free' means the landlord pays).",
+   "topic": "district_cooling",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "sce.district_cooling_charges",
+   "title": "Charges that need the approval of the Supreme Council of Energy",
+   "value": [
+    "connection charges",
+    "disconnection and reconnection charges",
+    "cooling capacity charges",
+    "consumption tariffs",
+    "meter maintenance tariffs",
+    "surcharge on low chilled water temperature difference (low Delta T)",
+    "surcharge on excess cooling load",
+    "billing service charges"
+   ],
+   "unit": "list",
+   "applies_to": "all charges and tariffs proposed by district cooling permit holders, and any change to them; no permit holder may collect a charge the SCE has not approved (art. 12(b))",
+   "effective_from": null,
+   "effective_from_basis": "as above",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "ecr6_2021",
+     "where": "Article (12)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "district_cooling",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "tenancy.auto_renewal",
+   "title": "A lease that runs out while the tenant stays on is renewed",
+   "value": "renewed for the same term or for one year, whichever is shorter, on the same terms",
+   "unit": "rule",
+   "applies_to": "a lease whose term has expired while the tenant continues to occupy the property without objection from the landlord",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007 (26 November 2007); it came into force 60 days after publication in the Official Gazette (art. 37), a date the page does not give. Article not amended by Law No. 33 of 2008",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 6"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "tenancy.no_unilateral_termination",
+   "title": "Neither side may end a valid lease alone during its term",
+   "value": "only by mutual consent or under the law",
+   "unit": "rule",
+   "applies_to": "landlord and tenant during the term of a valid lease",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007 (26 November 2007); it came into force 60 days after publication in the Official Gazette (art. 37), a date the page does not give. Article not amended by Law No. 33 of 2008",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 7"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "tenancy.eviction_during_term",
+   "title": "Grounds on which a landlord may seek eviction before the lease ends",
+   "value": [
+    {
+     "ground": "a",
+     "text": "rent or part of it unpaid 30 days after a notice asking for payment, unless agreed otherwise",
+     "days_after_notice": 30
+    },
+    {
+     "ground": "b",
+     "text": "subletting without the landlord's written approval"
+    },
+    {
+     "ground": "c",
+     "text": "use for an illegal purpose or one against public order or morals"
+    },
+    {
+     "ground": "d",
+     "text": "business premises left unoccupied without valid reason for 30 consecutive or 90 non-consecutive days in a year, unless agreed otherwise"
+    },
+    {
+     "ground": "e",
+     "text": "changes that endanger the property's safety beyond restoring, or damage by deliberate act or gross negligence"
+    },
+    {
+     "ground": "f",
+     "text": "use for another purpose than leased, or use against planning, construction and land-use rules"
+    },
+    {
+     "ground": "g",
+     "text": "property likely to collapse, proved by a Dubai Municipality technical report"
+    },
+    {
+     "ground": "h",
+     "text": "any other obligation of the law or the lease not met 30 days after a notice asking the tenant to comply",
+     "days_after_notice": 30
+    },
+    {
+     "ground": "i",
+     "text": "demolition and reconstruction required by government for urban development"
+    }
+   ],
+   "unit": "list of grounds; the notice is served through a notary public or by registered mail",
+   "applies_to": "a landlord asking for eviction before the lease expires; the eviction itself is ordered by the Rental Disputes Center, not by the landlord",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 25; in force on publication in the Official Gazette",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law33_2008",
+     "where": "art. 25(1) of Law No. 26 of 2007 as replaced"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "tenancy.eviction_at_expiry_grounds",
+   "title": "Grounds on which a landlord may seek eviction when the lease ends",
+   "value": [
+    {
+     "ground": "a",
+     "text": "the owner will demolish and reconstruct, or add structures that stop the tenant using the property, with the required permits"
+    },
+    {
+     "ground": "b",
+     "text": "restoration or comprehensive maintenance that cannot be done with the tenant in place, verified by a Dubai Municipality technical report"
+    },
+    {
+     "ground": "c",
+     "text": "the owner wants it for own use or for a first-degree relative, and proves owning no suitable alternative property"
+    },
+    {
+     "ground": "d",
+     "text": "the owner wants to sell it"
+    }
+   ],
+   "unit": "list of grounds; each needs the 12-month notice of rent.eviction_notice",
+   "applies_to": "a landlord asking for eviction on expiry of the lease",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 25; in force on publication in the Official Gazette",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law33_2008",
+     "where": "art. 25(2) of Law No. 26 of 2007 as replaced"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "tenancy.relet_after_own_use",
+   "title": "After evicting for own use, the owner may not let to someone else for a period",
+   "value": {
+    "residential_years": 2,
+    "non_residential_years": 3
+   },
+   "unit": "years from retaking possession",
+   "applies_to": "a landlord who retook the property for own use or a first-degree relative under art. 25(2)(c); otherwise the tenant may ask the Tribunal for fair compensation",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 26",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law33_2008",
+     "where": "art. 26 of Law No. 26 of 2007 as replaced"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "tenancy.sale_keeps_lease",
+   "title": "A sale does not end a fixed-term lease",
+   "value": "the tenant may stay under the lease made with the previous owner",
+   "unit": "rule",
+   "applies_to": "a property sold during a fixed-term lease",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007 (26 November 2007); it came into force 60 days after publication in the Official Gazette (art. 37), a date the page does not give. Article not amended by Law No. 33 of 2008",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 28"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "tenancy.security_deposit",
+   "title": "Security deposit paid to the landlord",
+   "value": "allowed; refunded in full or the remainder at the end of the lease",
+   "unit": "rule; the law sets no amount",
+   "applies_to": "a landlord who takes a deposit to secure maintenance of the property; the tenant returns the property as received except ordinary wear and tear (art. 21); disputes go to the Tribunal",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007; in force 60 days after publication (art. 37). Articles not amended by Law No. 33 of 2008",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 20 and art. 21"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "note": "The amount is whatever the lease says. Figures such as 5% or 10% of the rent are market custom, not law.",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "rent.two_year_freeze",
+   "title": "No rent increase or change of terms in the first two years of a lease (repealed)",
+   "value": 2,
+   "unit": "years from the start of the contractual relationship",
+   "applies_to": "nobody since Law No. 33 of 2008 replaced art. 9; kept so that the skills can recognise the old rule",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007; in force 60 days after publication (art. 37)",
+   "effective_to": "2008-12-01",
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 9 as first issued"
+    },
+    {
+     "id": "law33_2008",
+     "where": "art. 1, which supersedes art. 9"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "note": "effective_to is the first day of the replacing text, as in the other Law 33/2008 records.",
+   "_until": "2008-12-01",
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "shared_housing.law4_2026",
+   "title": "Shared housing needs a permit (Law No. 4 of 2026)",
+   "value": {
+    "permit_validity_years": [
+     1,
+     2
+    ],
+    "renewal_application_days_before_expiry": 30,
+    "fine_aed": {
+     "min": 500,
+     "max": 500000,
+     "repeat_within_one_year_max": 1000000
+    },
+    "compliance_period_years": 1,
+    "in_force_after_days_from_publication": 180
+   },
+   "unit": "as named",
+   "applies_to": "units let for shared housing in Dubai, including private development zones and free zones; collective labour accommodation is excluded. Only the owner or an authorised establishment may let a shared housing unit; tenants may not sublet any part of it. Disputes go only to the Rental Disputes Center.",
+   "effective_from": null,
+   "effective_from_basis": "180 days after publication in the Official Gazette; the source page does not give the publication date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "gdmo_law4_2026",
+     "where": "news release of 11 March 2026"
+    }
+   ],
+   "kind": "secondary",
+   "checked": "2026-12-17",
+   "note": "Read from the Government of Dubai Media Office release, not from the gazette text, which we could not reach. Occupancy limits and permitted areas are set by Dubai Municipality and are not in this record.",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "dewa.move_in_security_deposit",
+   "title": "DEWA security deposit when moving in",
+   "value": {
+    "flat": 2000,
+    "villa": 4000
+   },
+   "unit": "AED, refundable; for non-residential premises DEWA sets it from consumption",
+   "applies_to": "residential premises activated through the DEWA move-in service, usually started automatically after Ejari registration. An owner's deposit is refunded only on sale of the premises.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; page last updated 16 May 2026",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_move_in",
+     "where": "Service Fees: Security Deposit"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "dewa.move_in_activation",
+   "title": "DEWA charges to connect electricity and water when moving in",
+   "value": {
+    "small_meters": 125,
+    "large_meters": 300,
+    "registration": 10,
+    "knowledge": 10,
+    "innovation": 10
+   },
+   "unit": "AED per activation",
+   "applies_to": "small meters are directly connected single and three phase meters (most homes); large meters are CT or HV meters. Holders of the Thukher and Sanad cards (UAE nationals) get 50% off the activation charges.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; page last updated 16 May 2026",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_move_in",
+     "where": "Service Fees: Activation Charges"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "note": "The page does not say whether VAT is added; the script adds none.",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  }
+ ],
+ "sources": {
+  "ecr30_2013": {
+   "title": "Executive Council Resolution No. (30) of 2013 Approving Fees of the Land Department",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
+   "doc_date": "2013-09-18",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261011190203/https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
+   "archive_date": "2026-10-11",
+   "check": [
+    "4% of the",
+    "0.25% of the mortgage (debt) value",
+    "Discharging a mortgage",
+    "shared equally by the seller and purchaser"
+   ]
+  },
+  "dld_sale": {
+   "title": "Property Sale Registration (e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Seller: 2% of the sale value",
+    "Buyer: 2% of the sale value",
+    "AED 250 Title Deed Certificate Issuance Fee",
+    "AED 4,000 + VAT If the sale value is AED 500,000 or more",
+    "AED 2,000 + VAT If the sale value is less than AED 500,000"
+   ]
+  },
+  "dld_sale_mortgaged": {
+   "title": "Registering the sale of a mortgaged property (e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261016232850/https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property",
+   "archive_date": "2026-10-16",
+   "check": [
+    "the fee will be 2100 AED",
+    "the fee will be AED 4,200",
+    "AED 1,290 fee for the mortgage release procedure",
+    "The registrar's fees will be exempted in the event that a mortgage is registered on the same day"
+   ]
+  },
+  "dld_initial_sale": {
+   "title": "Request to register the initial sale (Oqood, off-plan; e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "The seller: 2% of the sale value",
+    "The purchaser: 2% of the sale value",
+    "AED 1000 fee",
+    "within 90 days from the date of signing the contract"
+   ]
+  },
+  "dld_mortgage": {
+   "title": "Mortgage registration application (e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "0.25% of the mortgage value",
+    "AED 4,000 service fee",
+    "AED 5,000 service fee"
+   ]
+  },
+  "dld_ejari": {
+   "title": "Register / renew a tenancy contract, Ejari (e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/registration-and-renewal-of-lease-application/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Total: 177.75 AED",
+    "Total: 220 AED",
+    "AED 100 for registering a tenancy contract"
+   ]
+  },
+  "dld_golden_visa": {
+   "title": "Request for Golden Visa, real estate investor (e-service page)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "equal to or more than 2 million AED at the time of purchase",
+    "The property may be mortgaged",
+    "The total is AED 9,884.75"
+   ]
+  },
+  "gdrfa_golden_visa": {
+   "title": "Issuing a golden residence permit for investors",
+   "publisher": "General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA)",
+   "url": "https://gdrfad.gov.ae/en/node/13914",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "mortgaged property is acceptable",
+    "the value of the share must not be less than AED 2 million",
+    "place a lien on the property"
+   ]
+  },
+  "uae_golden_visa": {
+   "title": "Golden visa (UAE Government portal)",
+   "publisher": "UAE Government portal u.ae (TDRA)",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261209083857/https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+   "archive_date": "2026-12-09",
+   "check": [
+    "5 years (real estate investments)",
+    "Minimum capital of AED 2 million"
+   ]
+  },
+  "cbuae_mortgage_regs": {
+   "title": "Regulations Regarding Mortgage Loans (Circular 31/2013), consolidated version 2 as of 8 April 2020",
+   "publisher": "Central Bank of the UAE, CBUAE Rulebook",
+   "url": "https://rulebook.centralbank.ae/node/2850",
+   "pdf": "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2850_VER2.pdf",
+   "doc_date": "2020-04-08",
+   "language": "English and Arabic",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Effective from 28/12/2013",
+    "maximum 80% of the value of the property",
+    "maximum 70% of the value of the property",
+    "60% of the value of the property, regardless of value",
+    "is 50% regardless of purpose, value, or category of purchaser",
+    "The maximum tenor of the mortgage loan is 25 years"
+   ]
+  },
+  "cbuae_mortgage_regs_v1": {
+   "title": "Regulations Regarding Mortgage Loans (Circular 31/2013), version 1 as first issued",
+   "publisher": "Central Bank of the UAE, CBUAE Rulebook",
+   "url": "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2850_VER1.pdf",
+   "doc_date": "2013-10-28",
+   "language": "English and Arabic (scanned PDF)",
+   "checked": "2026-12-13",
+   "archive": "https://web.archive.org/web/20250120064126/https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2850_VER1.pdf",
+   "archive_date": "2025-01-20",
+   "check": []
+  },
+  "cbuae_fee_caps": {
+   "title": "Notice 3986/2019: amendments to Appendix 2 of Regulation 29/2011 (maximum fees on retail products)",
+   "publisher": "Central Bank of the UAE, CBUAE Rulebook",
+   "url": "https://rulebook.centralbank.ae/node/4067",
+   "doc_date": "2019-10-08",
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Effective from 8/10/2019",
+    "Max 1% of outstanding balance or 10,000, whichever is less",
+    "Max 700"
+   ]
+  },
+  "decree43_2013": {
+   "title": "Decree No. (43) of 2013 Determining Rent Increase for Real Property in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html",
+   "doc_date": "2013-12-18",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261206194412/https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html",
+   "archive_date": "2026-12-06",
+   "check": [
+    "no Rent increase, where the Rent",
+    "twenty percent (20%) of the Rent",
+    "Rent Index of"
+   ]
+  },
+  "law26_2007": {
+   "title": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "doc_date": "2007",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "archive_date": "2026-11-30",
+   "check": [
+    "Lease Contract"
+   ]
+  },
+  "law33_2008": {
+   "title": "Law No. (33) of 2008 Amending Law No. (26) of 2007 (text of the amended law)",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+   "doc_date": "2008",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+   "archive_date": "2026-11-30",
+   "check": [
+    "no less than ninety (90) days before the date on which the Lease Contract expires",
+    "twelve (12) months"
+   ]
+  },
+  "dewa_slab_tariff": {
+   "title": "Slab Tariff (electricity, water, meter service charge, fuel surcharge)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "doc_date": "page last updated 16 May 2026; fuel surcharge block labelled December 2026",
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": true,
+   "archive": "https://web.archive.org/web/20261207220947/https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "archive_date": "2026-12-07",
+   "check": [
+    "0 - 2000",
+    "0.230",
+    "0.380",
+    "7.700",
+    "10.120",
+    "Meter Type 3",
+    "Fuel Surcharge - ",
+    "0.060/kWh",
+    "1.100/m³",
+    "5% VAT is applicable"
+   ]
+  },
+  "dewa_slab_tariff_archive": {
+   "title": "Slab Tariff page as kept by the Internet Archive, every copy since October 2019 (source of the fuel surcharge history)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA); copies by the Internet Archive",
+   "url": "https://web.archive.org/web/2019*/https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "doc_date": "copies of 24 October 2019 to 7 December 2026",
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "note": "Each row of tables/dewa_fuel_surcharge.csv links the dated copy it was read from."
+  },
+  "dewa_tariff_calculator": {
+   "title": "Tariff Calculator",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/consumer/billing/tariff-calculator",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": "https://web.archive.org/web/20261201142408/https://www.dewa.gov.ae/en/consumer/billing/tariff-calculator",
+   "archive_date": "2026-12-01",
+   "check": [
+    "Tariff Calculator",
+    "Kilowatt Hours",
+    "Cubic meter"
+   ],
+   "note": "Used to verify the code: five consumption pairs were entered by hand on 13 December 2026 and the results copied into tests/vectors.json (cases marked 'dewa_calculator'). An archive cannot keep a calculator's answers."
+  },
+  "dewa_m3_news": {
+   "title": "DEWA adopts cubic metre as the unit to measure water consumption instead of the imperial gallon starting from March 2025 billing cycle (news, 9 February 2025)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2025/02/dewa-adopts-cubic-metre-as-the-unit",
+   "doc_date": "2025-02-09",
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "March 2025 billing cycle",
+    "imperial gallon"
+   ]
+  },
+  "decree1_2015": {
+   "title": "Decree No. (1) of 2015 Concerning the Sewerage Fee in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Decree%20No.%20%281%29%20of%202015.pdf",
+   "doc_date": "2015-02-03",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "manual": false,
+   "pdf": true,
+   "archive": null,
+   "archive_date": null,
+   "check": []
+  },
+  "decree47_2024": {
+   "title": "Decree No. (47) of 2024 amending Decree No. (1) of 2015 concerning the sewerage fee (Official Gazette No. 688, 13 November 2024)",
+   "publisher": "Dubai Municipality (document library)",
+   "url": "https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/",
+   "doc_date": "2024-07-10",
+   "language": "Arabic (official text; no English version is published)",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": "https://web.archive.org/web/20260607050201/https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/",
+   "archive_date": "2026-06-07",
+   "check": [
+    "Decree No. (47) of 2024"
+   ],
+   "note": "The page links the Gazette PDF on dmpmedia.dm.gov.ae (uploads/2024/12). The page title says 'Decree No. (1) of 2025'; the decree itself amends Decree No. (1) of 2015."
+  },
+  "uae_leasing": {
+   "title": "Leasing a property in the UAE",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": "https://web.archive.org/web/20261213194325/https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "archive_date": "2026-12-13",
+   "check": [
+    "Tenants must pay housing fees to Dubai Municipality, which is calculated at the rate of 5 per cent of the yearly rental charges",
+    "added to the monthly electricity and water bills"
+   ]
+  },
+  "dm_services": {
+   "title": "Dubai Municipality Services: Adjust Housing Fees",
+   "publisher": "Dubai Municipality",
+   "url": "https://www.dm.gov.ae/dubai-municipality-services/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": "https://web.archive.org/web/20260611125719/https://www.dm.gov.ae/dubai-municipality-services/",
+   "archive_date": "2026-06-11",
+   "check": [
+    "Adjust Housing Fees",
+    "housing fees on leased or owned units based on rental value"
+   ]
+  },
+  "salik_rates": {
+   "title": "Variable Toll Rates",
+   "publisher": "Salik Company PJSC (Dubai's toll gate operator)",
+   "url": "https://www.salik.ae/en/Toll-Gates/variable-toll-rates",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "6 AM - 10 AM",
+    "10 AM - 4 PM",
+    "4 PM - 8 PM",
+    "8 PM - 1 AM",
+    "1 AM - 6 AM",
+    "Ramadan Timing",
+    "AED 6 + VAT",
+    "AED 4 + VAT",
+    "With effect from 1 June 2026"
+   ]
+  },
+  "salik_gates": {
+   "title": "Toll Locations (gate names and map positions)",
+   "publisher": "Salik Company PJSC",
+   "url": "https://www.salik.ae/en/Toll-Gates/toll-gates",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Al Barsha",
+    "Business Bay Crossing",
+    "Al Safa South",
+    "Jebel Ali"
+   ]
+  },
+  "salik_faq": {
+   "title": "FAQs (Tolls & Charges)",
+   "publisher": "Salik Company PJSC",
+   "url": "https://www.salik.ae/en/support/FAQs",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "within one hour, you will be charged once only",
+    "Electric vehicles are not exempted"
+   ]
+  },
+  "parkin_variable": {
+   "title": "Variable parking tariff",
+   "publisher": "Parkin Company PJSC (Dubai's public parking operator)",
+   "url": "https://www.parkin.ae/variable-parking-tariff",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Effective April 4, 2025",
+    "from 8am to 10am and from 4pm to 8pm",
+    "AED 6 for the first hour",
+    "from 10pm to 8am",
+    "Sundays and public holidays"
+   ]
+  },
+  "parkin_zones": {
+   "title": "Parking Information: SMS guide and parking zones info",
+   "publisher": "Parkin Company PJSC",
+   "url": "https://www.parkin.ae/parking-information",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Premium Roadside Parking Zone Code AP",
+    "Standard Plots Parking Zone Code B",
+    "A00000 123A",
+    "Peak hours: 8 AM to 10 AM | 4 PM to 8 PM"
+   ]
+  },
+  "rta_parking_spaces": {
+   "title": "Number of parking spaces per zone (open dataset, load of 4 November 2025)",
+   "publisher": "Roads and Transport Authority (RTA), Dubai Pulse / data.dubai",
+   "url": "https://data.dubai/",
+   "doc_date": "2025-11-04",
+   "language": "English and Arabic",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "licence": "Dubai Open Data Licence",
+   "note": "Columns community_name_ar, community_name_en, community_num, parking_area ('AREA 365'), park_spaces_count. Downloaded with a data.dubai account; the portal has no stable per-dataset address for anonymous readers."
+  },
+  "rta_parking_rates": {
+   "title": "Parking rates (open dataset, monthly tables January 2018 to August 2025)",
+   "publisher": "Roads and Transport Authority (RTA), Dubai Pulse / data.dubai",
+   "url": "https://data.dubai/",
+   "doc_date": "2025-09-09",
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "licence": "Dubai Open Data Licence"
+  },
+  "dm_communities": {
+   "title": "Community (Dubai Municipality community layer, edition of 15 October 2026): number and English and Arabic name of each community",
+   "publisher": "Dubai Municipality, data.dubai",
+   "url": "https://data.dubai/",
+   "doc_date": "2026-10-15",
+   "language": "English and Arabic",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "licence": "Dubai Open Data Licence",
+   "note": "Only the number and the two names are used. The community boundaries are not included in this repository."
+  },
+  "ecr6_2021": {
+   "title": "Executive Council Resolution No. (6) of 2021 Regulating the Provision of District Cooling Services in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Executive%20Council%20Resolution%20No.%20(6)%20of%202021%20Regulating%20the%20Provision%20of%20District.html",
+   "doc_date": "2021-03-04",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-13",
+   "manual": false,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Cooling Capacity, Cooling Energy",
+    "The bills must include the following details",
+    "The SCE will approve all charges and tariffs",
+    "surcharge on low chilled water temperature"
+   ]
+  },
+  "dewa_move_in": {
+   "title": "Activation of Electricity/Water (Move-in), service guide (Service Fees section)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in",
+   "doc_date": "page last updated 16 May 2026",
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "2,000 for a Flat",
+    "4,000 for a villa",
+    "125 for connecting electricity and water",
+    "300 for connecting"
+   ]
+  },
+  "gdmo_law4_2026": {
+   "title": "Mohammed bin Rashid issues Law regulating the management and occupancy of shared housing in Dubai",
+   "publisher": "Government of Dubai Media Office",
+   "url": "https://mediaoffice.ae/en/news/2026/march/11-03/mohammed-bin-rashid-issues-law-regulating-the-management",
+   "doc_date": "2026-03-11",
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Law No. (4) of 2026",
+    "exclusive jurisdiction",
+    "180 days from the date of its publication"
+   ]
+  },
+  "dld_rental_index": {
+   "title": "Rental Index (calculator)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/rental-index/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Rental Index",
+    "Current Annual Rent (AED)"
+   ]
+  },
+  "rdc": {
+   "title": "Rental Disputes Center",
+   "publisher": "Dubai Land Department",
+   "url": "https://rdc.gov.ae/en/",
+   "doc_date": null,
+   "language": "English and Arabic",
+   "checked": "2026-12-17",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "note": "Opened in a browser on 2026-12-17 (scripts cannot reach it). The site lists the services (amicable settlement, lawsuits, contestations, execution); its filing fees were not readable there, so no fee is given here."
+  },
+  "dld_real_estate_data": {
+   "title": "Open Data: Real Estate Data (transactions, rents, projects and more, with CSV download)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Download as CSV",
+    "For previous year data kindly visit data.dubai"
+   ]
+  }
+ }
+}

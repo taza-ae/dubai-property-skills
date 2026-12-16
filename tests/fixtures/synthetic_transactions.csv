@@ -1,0 +1,102 @@
+actual_worth,area_id,area_name_ar,area_name_en,building_name_ar,building_name_en,has_parking,instance_date,master_project_ar,master_project_en,meter_rent_price,meter_sale_price,nearest_landmark_ar,nearest_landmark_en,nearest_mall_ar,nearest_mall_en,nearest_metro_ar,nearest_metro_en,no_of_parties_role_1,no_of_parties_role_2,no_of_parties_role_3,procedure_area,procedure_id,procedure_name_ar,procedure_name_en,project_name_ar,project_name_en,project_number,property_sub_type_ar,property_sub_type_en,property_sub_type_id,property_type_ar,property_type_en,property_type_id,property_usage_ar,property_usage_en,reg_type_ar,reg_type_en,reg_type_id,rent_value,rooms_ar,rooms_en,transaction_id,trans_group_ar,trans_group_en,trans_group_id,load_timestamp
+1000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00001,,,1,2026-12-01T00:00:00.000Z
+1010000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00002,,,1,2026-12-01T00:00:00.000Z
+1020000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00003,,,1,2026-12-01T00:00:00.000Z
+1030000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00004,,,1,2026-12-01T00:00:00.000Z
+1040000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00005,,,1,2026-12-01T00:00:00.000Z
+1050000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00006,,,1,2026-12-01T00:00:00.000Z
+1060000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00007,,,1,2026-12-01T00:00:00.000Z
+1070000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00008,,,1,2026-12-01T00:00:00.000Z
+1080000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00009,,,1,2026-12-01T00:00:00.000Z
+1090000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00010,,,1,2026-12-01T00:00:00.000Z
+1100000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00011,,,1,2026-12-01T00:00:00.000Z
+1110000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00012,,,1,2026-12-01T00:00:00.000Z
+1120000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00013,,,1,2026-12-01T00:00:00.000Z
+1130000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00014,,,1,2026-12-01T00:00:00.000Z
+1140000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00015,,,1,2026-12-01T00:00:00.000Z
+1150000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00016,,,1,2026-12-01T00:00:00.000Z
+1160000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00017,,,1,2026-12-01T00:00:00.000Z
+1170000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00018,,,1,2026-12-01T00:00:00.000Z
+1180000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00019,,,1,2026-12-01T00:00:00.000Z
+1190000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00020,,,1,2026-12-01T00:00:00.000Z
+1200000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00021,,,1,2026-12-01T00:00:00.000Z
+1210000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00022,,,1,2026-12-01T00:00:00.000Z
+1220000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00023,,,1,2026-12-01T00:00:00.000Z
+1230000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00024,,,1,2026-12-01T00:00:00.000Z
+1240000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00025,,,1,2026-12-01T00:00:00.000Z
+1250000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00026,,,1,2026-12-01T00:00:00.000Z
+1260000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00027,,,1,2026-12-01T00:00:00.000Z
+1270000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00028,,,1,2026-12-01T00:00:00.000Z
+1280000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00029,,,1,2026-12-01T00:00:00.000Z
+1290000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00030,,,1,2026-12-01T00:00:00.000Z
+1300000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00031,,,1,2026-12-01T00:00:00.000Z
+1310000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00032,,,1,2026-12-01T00:00:00.000Z
+1320000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00033,,,1,2026-12-01T00:00:00.000Z
+1330000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00034,,,1,2026-12-01T00:00:00.000Z
+1340000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00035,,,1,2026-12-01T00:00:00.000Z
+1350000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00036,,,1,2026-12-01T00:00:00.000Z
+1360000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00037,,,1,2026-12-01T00:00:00.000Z
+1370000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00038,,,1,2026-12-01T00:00:00.000Z
+1380000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00039,,,1,2026-12-01T00:00:00.000Z
+1390000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00040,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00041,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00042,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00043,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00044,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00045,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00046,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00047,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00048,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00049,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00050,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00051,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00052,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00053,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00054,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00055,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00056,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00057,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00058,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00059,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00060,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00061,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00062,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00063,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00064,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00065,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00066,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00067,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00068,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00069,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00070,,,1,2026-12-01T00:00:00.000Z
+600000,,,TEST AREA TWO,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,Studio,T-00071,,,1,2026-12-01T00:00:00.000Z
+2000000,,,TEST AREA THREE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,2 B/R,T-00072,,,1,2026-12-01T00:00:00.000Z
+2000000,,,TEST AREA THREE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,2 B/R,T-00073,,,1,2026-12-01T00:00:00.000Z
+2000000,,,TEST AREA THREE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,2 B/R,T-00074,,,1,2026-12-01T00:00:00.000Z
+2000000,,,TEST AREA THREE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,2 B/R,T-00075,,,1,2026-12-01T00:00:00.000Z
+2000000,,,TEST AREA THREE,,,,2026-03-15,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,2 B/R,T-00076,,,1,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00077,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00078,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00079,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00080,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00081,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00082,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00083,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00084,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00085,,,2,2026-12-01T00:00:00.000Z
+900000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,13,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00086,,,2,2026-12-01T00:00:00.000Z
+50000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,9,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00087,,,3,2026-12-01T00:00:00.000Z
+50000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,9,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00088,,,3,2026-12-01T00:00:00.000Z
+50000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,9,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00089,,,3,2026-12-01T00:00:00.000Z
+50000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,9,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00090,,,3,2026-12-01T00:00:00.000Z
+50000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,9,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00091,,,3,2026-12-01T00:00:00.000Z
+50000000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,9,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00092,,,3,2026-12-01T00:00:00.000Z
+777000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,110,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00093,,,1,2026-12-01T00:00:00.000Z
+777000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,110,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00094,,,1,2026-12-01T00:00:00.000Z
+777000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,110,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00095,,,2,2026-12-01T00:00:00.000Z
+777000,,,TEST AREA ONE,,,,2026-03-15,,,,,,,,,,,,,,,110,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00096,,,2,2026-12-01T00:00:00.000Z
+1000000,,,TEST AREA ONE,,,,1416-05-01,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00097,,,1,2026-12-01T00:00:00.000Z
+1000000,,,TEST AREA ONE,,,,1417-01-01,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00098,,,1,2026-12-01T00:00:00.000Z
+9999999,,,TEST AREA ONE,,,,2025-06-01,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00099,,,1,2026-12-01T00:00:00.000Z
+9999999,,,TEST AREA ONE,,,,2025-06-01,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00100,,,1,2026-12-01T00:00:00.000Z
+9999999,,,TEST AREA ONE,,,,2025-06-01,,,,,,,,,,,,,,,11,,,,,,,,,,Unit,,,Residential,,Existing Properties,,,,1 B/R,T-00101,,,1,2026-12-01T00:00:00.000Z

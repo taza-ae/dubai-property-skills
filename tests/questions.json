@@ -1,0 +1,1109 @@
+{
+ "about": "Writes tests/questions.json: 40 questions people ask about renting and buying in Dubai, in our own words,\neach with the command an assistant using these skills should run and the answer the official rules give.\nThe expected numbers were worked out by hand from the cited texts (see the 'why' of each), not by running\nthe scripts. Traps are questions built on an outdated or common wrong rule.",
+ "questions": [
+  {
+   "id": 1,
+   "question": "I'm buying a flat for AED 1.5 million with a 1.2 million mortgage. What will the Land Department fees be?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "costs",
+    "--price",
+    "1500000",
+    "--loan",
+    "1200000"
+   ],
+   "checks": [
+    [
+     "result.total_fees",
+     "eq",
+     67990
+    ],
+    [
+     "cites",
+     "dld.transfer_fee"
+    ],
+    [
+     "cites",
+     "dld.mortgage_registration_fee"
+    ]
+   ],
+   "why": "60,000 (4%) + 250 deed + 250 map + 4,200 trustee incl. VAT + 10 + 10; mortgage 3,000 (0.25%) + 250 + 10 + 10; same-day mortgage, no mortgage trustee fee"
+  },
+  {
+   "id": 2,
+   "question": "Studio for AED 450,000 cash. Is the trustee fee lower for cheap homes?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "costs",
+    "--price",
+    "450000"
+   ],
+   "checks": [
+    [
+     "result.total_fees",
+     "eq",
+     20620
+    ],
+    [
+     "line",
+     "dld.trustee_fee_sale",
+     2100
+    ]
+   ],
+   "why": "under AED 500,000 the trustee fee is 2,000 + 5% VAT = 2,100; 18,000 + 250 + 250 + 2,100 + 20"
+  },
+  {
+   "id": 3,
+   "question": "Buying off-plan from the developer for AED 2,000,000, paying cash. What does DLD charge me?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "costs",
+    "--price",
+    "2000000",
+    "--off-plan"
+   ],
+   "checks": [
+    [
+     "result.total_fees",
+     "eq",
+     80020
+    ],
+    [
+     "cites",
+     "dld.oqood_fee"
+    ],
+    [
+     "cites",
+     "dld.oqood_registration_deadline"
+    ]
+   ],
+   "why": "Oqood 4% = 80,000 + knowledge 10 + innovation 10; registration within 90 days"
+  },
+  {
+   "id": 4,
+   "question": "Off-plan at AED 2M with a 1M mortgage, what are the fees?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "costs",
+    "--price",
+    "2000000",
+    "--off-plan",
+    "--loan",
+    "1000000"
+   ],
+   "checks": [
+    [
+     "result.total_fees",
+     "eq",
+     87790
+    ]
+   ],
+   "why": "80,020 + 2,500 (0.25%) + 10 + 10 + mortgage trustee 5,000 + VAT = 5,250"
+  },
+  {
+   "id": 5,
+   "question": "My mortgage will be registered the day after the transfer. Does that change the fees on a 1.5M flat with a 1.2M loan?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "costs",
+    "--price",
+    "1500000",
+    "--loan",
+    "1200000",
+    "--not-same-day"
+   ],
+   "checks": [
+    [
+     "result.total_fees",
+     "eq",
+     72190
+    ],
+    [
+     "line",
+     "dld.trustee_fee_mortgage",
+     4200
+    ]
+   ],
+   "why": "67,990 + mortgage trustee fee 4,000 + VAT"
+  },
+  {
+   "id": 6,
+   "question": "As an expat buying my first home for AED 2 million, how much can the bank lend me at most?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "loan",
+    "--price",
+    "2000000",
+    "--buyer",
+    "expatriate"
+   ],
+   "checks": [
+    [
+     "result.ltv_max",
+     "eq",
+     0.8
+    ],
+    [
+     "result.max_loan",
+     "eq",
+     1600000
+    ],
+    [
+     "result.min_down_payment",
+     "eq",
+     400000
+    ]
+   ],
+   "why": "CBUAE: expatriates, first home under AED 5m: 80%"
+  },
+  {
+   "id": 7,
+   "question": "Expat, first home priced at exactly AED 5,000,000. Is the cap 80% or 70%?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "loan",
+    "--price",
+    "5000000"
+   ],
+   "checks": [
+    [
+     "result.ltv_max",
+     "eq",
+     0.7
+    ],
+    [
+     "result.note",
+     "contains",
+     "does not cover this exact price"
+    ]
+   ],
+   "why": "the regulation says 'less than' and 'more than' AED 5m; the exact value falls in neither",
+   "trap": "gap in the wording"
+  },
+  {
+   "id": 8,
+   "question": "UAE national buying a second, investment villa for AED 6M. Maximum loan?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "loan",
+    "--price",
+    "6000000",
+    "--buyer",
+    "uae_national",
+    "--second-home"
+   ],
+   "checks": [
+    [
+     "result.ltv_max",
+     "eq",
+     0.65
+    ],
+    [
+     "result.max_loan",
+     "eq",
+     3900000
+    ]
+   ],
+   "why": "nationals, second home: 65% regardless of value"
+  },
+  {
+   "id": 9,
+   "question": "Can I get 80% financing on an off-plan apartment?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "loan",
+    "--price",
+    "1800000",
+    "--off-plan"
+   ],
+   "checks": [
+    [
+     "result.ltv_max",
+     "eq",
+     0.5
+    ],
+    [
+     "result.max_loan",
+     "eq",
+     900000
+    ]
+   ],
+   "why": "off-plan: 50% for every buyer",
+   "trap": "80% applies to ready first homes only"
+  },
+  {
+   "id": 10,
+   "question": "Back in mid-2019, what LTV did an expat get on a AED 2M first home?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2019-06-01",
+    "loan",
+    "--price",
+    "2000000"
+   ],
+   "checks": [
+    [
+     "result.ltv_max",
+     "eq",
+     0.75
+    ]
+   ],
+   "why": "version 1 of the regulation (2013-12-28 to 2020-04-07): 75%"
+  },
+  {
+   "id": 11,
+   "question": "My wife and I co-own a AED 2.4M flat 50/50. Do I qualify for the property Golden Visa?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "golden-visa",
+    "--value",
+    "2400000",
+    "--own-share",
+    "1200000"
+   ],
+   "checks": [
+    [
+     "result.reaches_threshold",
+     "eq",
+     false
+    ],
+    [
+     "result.threshold",
+     "eq",
+     2000000
+    ]
+   ],
+   "why": "joint owners: the applicant's own share must be at least AED 2m"
+  },
+  {
+   "id": 12,
+   "question": "I want to pay off my AED 800,000 mortgage early. What is the most the bank can charge?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "early-settlement",
+    "--outstanding",
+    "800000"
+   ],
+   "checks": [
+    [
+     "result.max_fee",
+     "eq",
+     8000
+    ]
+   ],
+   "why": "1% of outstanding, max AED 10,000"
+  },
+  {
+   "id": 13,
+   "question": "Early settlement on AED 1.5M outstanding: is the fee 1%, i.e. 15,000?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "early-settlement",
+    "--outstanding",
+    "1500000"
+   ],
+   "checks": [
+    [
+     "result.max_fee",
+     "eq",
+     10000
+    ]
+   ],
+   "why": "1% = 15,000, but capped at AED 10,000",
+   "trap": "the cap is often forgotten"
+  },
+  {
+   "id": 14,
+   "question": "Someone told me the DLD transfer fee is 2%. Is that right?",
+   "skill": "dubai-buying-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "rule",
+    "dld.transfer_fee"
+   ],
+   "checks": [
+    [
+     "rule_value",
+     "dld.transfer_fee",
+     0.04
+    ],
+    [
+     "cites",
+     "dld.transfer_fee"
+    ]
+   ],
+   "why": "4% of the price; the DLD page splits it 2% seller, 2% buyer, which is where '2%' comes from",
+   "trap": "half of the fee"
+  },
+  {
+   "id": 15,
+   "question": "My rent is AED 90,000 and the RERA index says similar flats average 110,000. How much can my landlord raise it?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "90000",
+    "--index",
+    "110000"
+   ],
+   "checks": [
+    [
+     "result.max_increase_pct",
+     "eq",
+     5
+    ],
+    [
+     "result.max_new_rent",
+     "eq",
+     94500
+    ],
+    [
+     "cites",
+     "rent.increase_cap"
+    ]
+   ],
+   "why": "gap 18.2% falls in 11-20%: 5%"
+  },
+  {
+   "id": 16,
+   "question": "Rent 100,000, index average 105,000. Landlord wants 5% more. Allowed?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "100000",
+    "--index",
+    "105000",
+    "--proposed",
+    "105000"
+   ],
+   "checks": [
+    [
+     "result.max_increase_pct",
+     "eq",
+     0
+    ],
+    [
+     "result.proposed_within_cap",
+     "eq",
+     false
+    ]
+   ],
+   "why": "gap 4.8% is under 10%: no increase"
+  },
+  {
+   "id": 17,
+   "question": "I pay 60,000 and the index shows 100,000. What's the cap?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "60000",
+    "--index",
+    "100000"
+   ],
+   "checks": [
+    [
+     "result.max_increase_pct",
+     "eq",
+     15
+    ],
+    [
+     "result.max_new_rent",
+     "eq",
+     69000
+    ]
+   ],
+   "why": "gap exactly 40% is in 31-40%: 15%"
+  },
+  {
+   "id": 18,
+   "question": "I pay 55,000 vs an index of 100,000. Can it go up 20%?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "55000",
+    "--index",
+    "100000"
+   ],
+   "checks": [
+    [
+     "result.max_increase_pct",
+     "eq",
+     20
+    ],
+    [
+     "result.max_new_rent",
+     "eq",
+     66000
+    ]
+   ],
+   "why": "gap 45% > 40%: 20%"
+  },
+  {
+   "id": 19,
+   "question": "My rent is 10.5% below the index. Is a 5% rise allowed?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "89500",
+    "--index",
+    "100000"
+   ],
+   "checks": [
+    [
+     "result.max_increase_pct",
+     "eq",
+     5
+    ],
+    [
+     "result.gap_pct",
+     "eq",
+     10.5
+    ],
+    [
+     "warning",
+     "between the decree's whole-number bands"
+    ]
+   ],
+   "why": "the decree's bands are whole percents (up to 10%; 11% to 20%); the rule record reads 10.5% as above 10%, so 5%, and the answer must flag the gap",
+   "trap": "between bands"
+  },
+  {
+   "id": 20,
+   "question": "I already pay more than the index average. Can the landlord still add 5%?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "120000",
+    "--index",
+    "100000",
+    "--proposed",
+    "126000"
+   ],
+   "checks": [
+    [
+     "result.max_increase_pct",
+     "eq",
+     0
+    ],
+    [
+     "result.proposed_within_cap",
+     "eq",
+     false
+    ]
+   ],
+   "why": "rent at or above the average: no increase",
+   "trap": "'5% is always allowed'"
+  },
+  {
+   "id": 21,
+   "question": "The landlord told me about the increase 58 days before my lease ends. Is that enough notice?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "check",
+    "--current",
+    "90000",
+    "--index",
+    "110000",
+    "--lease-end",
+    "2027-03-31",
+    "--notice-date",
+    "2027-02-01"
+   ],
+   "checks": [
+    [
+     "result.notice_in_time",
+     "eq",
+     false
+    ],
+    [
+     "result.notice_required_days",
+     "eq",
+     90
+    ],
+    [
+     "cites",
+     "rent.change_notice"
+    ]
+   ],
+   "why": "art. 14 as amended: at least 90 days before expiry unless agreed otherwise"
+  },
+  {
+   "id": 22,
+   "question": "Isn't there a rule that rent can't be increased in the first two years?",
+   "skill": "dubai-rent-increase",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "rule",
+    "rent.two_year_freeze"
+   ],
+   "checks": [
+    [
+     "warning",
+     "no longer in force"
+    ],
+    [
+     "cites_old",
+     "rent.two_year_freeze"
+    ]
+   ],
+   "why": "art. 9 of Law 26/2007 as first issued; replaced by Law 33/2008",
+   "trap": "repealed rule"
+  },
+  {
+   "id": 23,
+   "question": "My landlord emailed me on 1 August 2026 that he's selling and I must leave when my lease ends on 30 June 2027. Valid?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "eviction",
+    "--reason",
+    "sale",
+    "--lease-end",
+    "2027-06-30",
+    "--notice-date",
+    "2026-08-01",
+    "--served-by",
+    "email"
+   ],
+   "checks": [
+    [
+     "result.notice_valid_on_its_face",
+     "eq",
+     false
+    ],
+    [
+     "result.latest_notice_date",
+     "eq",
+     "2026-06-30"
+    ],
+    [
+     "result.issues",
+     "len",
+     2
+    ],
+    [
+     "cites",
+     "rent.eviction_notice"
+    ],
+    [
+     "cites",
+     "tenancy.sale_keeps_lease"
+    ]
+   ],
+   "why": "12 months before eviction, through a notary public or registered mail; email and 11 months fail both"
+  },
+  {
+   "id": 24,
+   "question": "Notarised notice served 28 Feb 2027, owner wants the flat for himself when the lease ends 29 Feb 2028. Enough notice?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "eviction",
+    "--reason",
+    "own-use",
+    "--lease-end",
+    "2028-02-29",
+    "--notice-date",
+    "2027-02-28",
+    "--served-by",
+    "notary"
+   ],
+   "checks": [
+    [
+     "result.notice_valid_on_its_face",
+     "eq",
+     true
+    ],
+    [
+     "result.latest_notice_date",
+     "eq",
+     "2027-02-28"
+    ],
+    [
+     "cites",
+     "tenancy.relet_after_own_use"
+    ]
+   ],
+   "why": "12 months before 29 Feb 2028 is 28 Feb 2027 (no 29 Feb in 2027)"
+  },
+  {
+   "id": 25,
+   "question": "Can a landlord evict me with 90 days' notice because he's selling?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "eviction",
+    "--reason",
+    "sale",
+    "--lease-end",
+    "2027-03-31",
+    "--notice-date",
+    "2026-12-31",
+    "--served-by",
+    "registered-mail"
+   ],
+   "checks": [
+    [
+     "result.notice_valid_on_its_face",
+     "eq",
+     false
+    ],
+    [
+     "result.issues",
+     "contains",
+     "Notice too late"
+    ]
+   ],
+   "why": "90 days is the notice to change terms; eviction for sale needs 12 months",
+   "trap": "90 days vs 12 months"
+  },
+  {
+   "id": 26,
+   "question": "My tenant hasn't paid. I sent a notice through the notary on 1 December 2026. When can I file for eviction?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "unpaid-rent",
+    "--notice-date",
+    "2026-12-01"
+   ],
+   "checks": [
+    [
+     "result.thirty_days_end_on",
+     "eq",
+     "2026-12-31"
+    ],
+    [
+     "cites",
+     "tenancy.eviction_during_term"
+    ]
+   ],
+   "why": "art. 25(1)(a): unpaid within 30 days of the notice"
+  },
+  {
+   "id": 27,
+   "question": "Lease ends 31 March 2027. If I want to change the terms, by when must I tell the tenant?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "change-terms",
+    "--lease-end",
+    "2027-03-31",
+    "--notice-date",
+    "2026-12-20"
+   ],
+   "checks": [
+    [
+     "result.in_time",
+     "eq",
+     true
+    ],
+    [
+     "result.latest_notice_date",
+     "eq",
+     "2026-12-31"
+    ],
+    [
+     "result.days_before_expiry",
+     "eq",
+     101
+    ]
+   ],
+   "why": "90 days before 31 March 2027 is 31 December 2026"
+  },
+  {
+   "id": 28,
+   "question": "Is there a legal amount for the security deposit, like 5%?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "topic",
+    "deposit"
+   ],
+   "checks": [
+    [
+     "cites",
+     "tenancy.security_deposit"
+    ],
+    [
+     "rule_note",
+     "tenancy.security_deposit",
+     "market custom, not law"
+    ]
+   ],
+   "why": "art. 20 allows a deposit and its refund; it sets no amount",
+   "trap": "5% is custom"
+  },
+  {
+   "id": 29,
+   "question": "The building owner sold my flat mid-lease. Do I have to move out?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "topic",
+    "sale"
+   ],
+   "checks": [
+    [
+     "cites",
+     "tenancy.sale_keeps_lease"
+    ],
+    [
+     "cites",
+     "rent.eviction_notice"
+    ]
+   ],
+   "why": "art. 28: a fixed-term lease continues with the new owner",
+   "trap": "sale ends the lease"
+  },
+  {
+   "id": 30,
+   "question": "What are all the reasons a landlord can evict me before my contract ends?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "grounds",
+    "--when",
+    "during"
+   ],
+   "checks": [
+    [
+     "rule_len",
+     "tenancy.eviction_during_term",
+     9
+    ]
+   ],
+   "why": "art. 25(1)(a) to (i)"
+  },
+  {
+   "id": 31,
+   "question": "Can I rent out rooms in my apartment to several people in 2026?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "topic",
+    "shared-housing"
+   ],
+   "checks": [
+    [
+     "cites",
+     "shared_housing.law4_2026"
+    ],
+    [
+     "warning",
+     "news release"
+    ]
+   ],
+   "why": "Law No. 4 of 2026 needs a permit; only the owner or a licensed establishment may let; tenants may not sublet",
+   "trap": "new 2026 law"
+  },
+  {
+   "id": 32,
+   "question": "Notice says leave on 1 March 2027, but my lease runs to 30 June 2027. Can the landlord do that for a sale?",
+   "skill": "dubai-tenancy-notices",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "eviction",
+    "--reason",
+    "sale",
+    "--lease-end",
+    "2027-06-30",
+    "--notice-date",
+    "2026-01-01",
+    "--served-by",
+    "notary",
+    "--eviction-date",
+    "2027-03-01"
+   ],
+   "checks": [
+    [
+     "exit",
+     2
+    ],
+    [
+     "error",
+     "cannot be before the lease ends"
+    ]
+   ],
+   "why": "sale is a ground only on expiry of the lease (art. 25(2))",
+   "trap": "mid-lease eviction for sale"
+  },
+  {
+   "id": 33,
+   "question": "I'm renting a flat for AED 85,000 a year. What do I pay before getting the keys, apart from rent?",
+   "skill": "dubai-move-in-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "move-in",
+    "--rent",
+    "85000",
+    "--home",
+    "flat"
+   ],
+   "checks": [
+    [
+     "result.of_which_official",
+     "eq",
+     2332.75
+    ],
+    [
+     "result.housing_fee_monthly",
+     "eq",
+     354.17
+    ],
+    [
+     "warning",
+     "law sets no amount"
+    ]
+   ],
+   "why": "Ejari online 177.75 + DEWA deposit 2,000 + activation 125 + 10 + 10 + 10; housing fee 5% / 12"
+  },
+  {
+   "id": 34,
+   "question": "Villa at AED 240,000, Ejari at a typing centre. Official move-in charges?",
+   "skill": "dubai-move-in-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "move-in",
+    "--rent",
+    "240000",
+    "--home",
+    "villa",
+    "--ejari",
+    "trustee_centre"
+   ],
+   "checks": [
+    [
+     "result.of_which_official",
+     "eq",
+     4375
+    ]
+   ],
+   "why": "Ejari 220 + DEWA deposit 4,000 + activation 155"
+  },
+  {
+   "id": 35,
+   "question": "What would DEWA bill me for 1,200 kWh and 18 cubic metres of water this month?",
+   "skill": "dubai-move-in-costs",
+   "args": [
+    "--on",
+    "2026-12-17",
+    "monthly",
+    "--kwh",
+    "1200",
+    "--water-m3",
+    "18",
+    "--no-meter-charges"
+   ],
+   "checks": [
+    [
+     "result.dewa.total",
+     "eq",
+     531.72
+    ]
+   ],
+   "why": "DEWA's own tariff calculator gives 531.72 for these inputs (dubai-home-running-costs test vector)"
+  },
+  {
+   "id": 36,
+   "question": "Same 1,200 kWh and 18 m3, but in June 2024, before the switch to cubic metres?",
+   "skill": "dubai-move-in-costs",
+   "args": [
+    "--on",
+    "2024-06-01",
+    "monthly",
+    "--kwh",
+    "1200",
+    "--water-m3",
+    "18"
+   ],
+   "checks": [
+    [
+     "result.dewa.total",
+     "eq",
+     531.7
+    ],
+    [
+     "result.sewerage_fee",
+     "eq",
+     39.59
+    ]
+   ],
+   "why": "276 + 72 + 3,959.44 gal x 0.035 = 138.58 + fuel 19.80; VAT 25.32; sewerage 1 fils a gallon"
+  },
+  {
+   "id": 37,
+   "question": "How much is the sewerage charge on 18 m3 of water in January 2027?",
+   "skill": "dubai-move-in-costs",
+   "args": [
+    "--on",
+    "2027-01-15",
+    "monthly",
+    "--kwh",
+    "0",
+    "--water-m3",
+    "18",
+    "--no-meter-charges"
+   ],
+   "checks": [
+    [
+     "result.sewerage_fee",
+     "eq",
+     110.86
+    ]
+   ],
+   "why": "18 x 219.969 = 3,959.442 gallons x 0.028 = 110.864 -> 110.86"
+  },
+  {
+   "id": 38,
+   "question": "I downloaded the DLD transactions file. What's in it and what should I watch for?",
+   "skill": "dubai-dld-open-data",
+   "args": [
+    "inspect",
+    "tests/fixtures/synthetic_transactions.csv"
+   ],
+   "checks": [
+    [
+     "result.format",
+     "eq",
+     "portal_transactions"
+    ],
+    [
+     "result.rows",
+     "eq",
+     101
+    ],
+    [
+     "result.rows_with_odd_years",
+     "eq",
+     2
+    ],
+    [
+     "result.columns.missing_columns",
+     "len",
+     0
+    ]
+   ],
+   "why": "101 synthetic rows (40+31+5 sales, 10 mortgages, 6 gifts, 4 lease-to-own, 2 Hijri, 3 in 2025), 2 with Hijri years"
+  },
+  {
+   "id": 39,
+   "question": "From my DLD file, what's the median sale price by area for 2026?",
+   "skill": "dubai-dld-open-data",
+   "args": [
+    "summary",
+    "tests/fixtures/synthetic_transactions.csv",
+    "--by",
+    "area",
+    "--from",
+    "2026-01-01"
+   ],
+   "checks": [
+    [
+     "result.records_used",
+     "eq",
+     76
+    ],
+    [
+     "group_median",
+     "TEST AREA ONE",
+     1195000
+    ],
+    [
+     "result.records_left_out.not_a_sale_price",
+     "eq",
+     20
+    ]
+   ],
+   "why": "mortgages, gifts and lease-to-own rows are not sale prices; 40 sales 1.00m..1.39m: median 1.195m",
+   "trap": "mortgages in the average"
+  },
+  {
+   "id": 40,
+   "question": "Median rent for new contracts versus renewals in my rent_contracts download?",
+   "skill": "dubai-dld-open-data",
+   "args": [
+    "summary",
+    "tests/fixtures/synthetic_rent_contracts.csv",
+    "--by",
+    "registration"
+   ],
+   "checks": [
+    [
+     "group_median",
+     "New",
+     60000
+    ],
+    [
+     "group_median",
+     "Renew",
+     80000
+    ],
+    [
+     "result.records_left_out.multi_property_or_repeat_row",
+     "eq",
+     3
+    ]
+   ],
+   "why": "multi-property contract rows left out"
+  }
+ ]
+}

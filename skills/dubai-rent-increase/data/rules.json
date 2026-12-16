@@ -1,0 +1,226 @@
+{
+ "about": "Rules used by the dubai-rent-increase skill, copied from the files in data/ by tools/build.py. Do not edit here.",
+ "credit": "Source: Taza (https://taza.ae), dubai-property-skills, CC BY 4.0",
+ "rules": [
+  {
+   "id": "rent.increase_cap",
+   "title": "Maximum rent increase when a lease is renewed",
+   "value": [
+    {
+     "gap_max": 10,
+     "max_increase": 0
+    },
+    {
+     "gap_min": 11,
+     "gap_max": 20,
+     "max_increase": 5
+    },
+    {
+     "gap_min": 21,
+     "gap_max": 30,
+     "max_increase": 10
+    },
+    {
+     "gap_min": 31,
+     "gap_max": 40,
+     "max_increase": 15
+    },
+    {
+     "gap_gt": 40,
+     "max_increase": 20
+    }
+   ],
+   "unit": "gap and increase in percent; the increase is a percent of the current rent",
+   "formula": "gap = (average rent of similar units − current rent) / average rent × 100; the band of the gap gives the maximum increase",
+   "applies_to": "renewal of lease contracts by all landlords in Dubai, private or public, including special development zones and free zones such as the DIFC (art. 2). The average rent of similar units is the one in the Rent Index of the Emirate of Dubai approved by RERA (art. 3), today the DLD Rental Index calculator.",
+   "effective_from": "2013-12-18",
+   "effective_from_basis": "in force on the day of issue (art. 4)",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "decree43_2013",
+     "where": "Articles (1) to (4)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The decree states the bands in whole percents (up to 10%; 11% to 20%; 21% to 30%; 31% to 40%; more than 40%). For a gap that falls between two bands, such as 10.5%, max_rent_increase() uses the lower band: a gap above 10 and up to 20 gives 5%, above 20 and up to 30 gives 10%, and so on. A rent at or above the average gives no increase. The index value itself comes only from the official DLD calculator; this library does not estimate it.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "rent.change_notice",
+   "title": "Notice before changing the terms of a lease, including the rent",
+   "value": 90,
+   "unit": "days before the lease expires",
+   "applies_to": "either party that wishes to amend any term of a lease contract at renewal, unless the parties agreed otherwise",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 14 of Law No. 26 of 2007; in force on publication in the Official Gazette",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law33_2008",
+     "where": "art. 14 of Law No. 26 of 2007 as replaced"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Before the amendment, art. 14 of Law No. 26 of 2007 asked for the same 90 days' notice for not renewing or amending.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "ejari.registration_fee",
+   "title": "Fee for registering or renewing a tenancy contract (Ejari)",
+   "value": {
+    "online": {
+     "registration": 100,
+     "knowledge": 10,
+     "innovation": 10,
+     "service_partner": 55,
+     "vat": 2.75,
+     "total": 177.75
+    },
+    "trustee_centre": {
+     "registration": 100,
+     "knowledge": 10,
+     "innovation": 10,
+     "service_partner": 95,
+     "vat": 4.75,
+     "total": 220
+    }
+   },
+   "unit": "AED per contract",
+   "applies_to": "online: through the Dubai REST app or the DLD website; trustee_centre: at a Real Estate Services Trustee centre",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "For a trustee centre the page gives the service partners' fee as 'AED 95 + VAT' and the total as AED 220; the parts add up to 219.75. The total is the page's own figure.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "rent.two_year_freeze",
+   "title": "No rent increase or change of terms in the first two years of a lease (repealed)",
+   "value": 2,
+   "unit": "years from the start of the contractual relationship",
+   "applies_to": "nobody since Law No. 33 of 2008 replaced art. 9; kept so that the skills can recognise the old rule",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007; in force 60 days after publication (art. 37)",
+   "effective_to": "2008-12-01",
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 9 as first issued"
+    },
+    {
+     "id": "law33_2008",
+     "where": "art. 1, which supersedes art. 9"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "note": "effective_to is the first day of the replacing text, as in the other Law 33/2008 records.",
+   "_until": "2008-12-01",
+   "_from_repo": "this repository (data/extra.json)"
+  }
+ ],
+ "sources": {
+  "decree43_2013": {
+   "title": "Decree No. (43) of 2013 Determining Rent Increase for Real Property in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html",
+   "doc_date": "2013-12-18",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261206194412/https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html",
+   "archive_date": "2026-12-06",
+   "check": [
+    "no Rent increase, where the Rent",
+    "twenty percent (20%) of the Rent",
+    "Rent Index of"
+   ]
+  },
+  "dld_ejari": {
+   "title": "Register / renew a tenancy contract, Ejari (e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/registration-and-renewal-of-lease-application/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Total: 177.75 AED",
+    "Total: 220 AED",
+    "AED 100 for registering a tenancy contract"
+   ]
+  },
+  "dld_rental_index": {
+   "title": "Rental Index (calculator)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/rental-index/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Rental Index",
+    "Current Annual Rent (AED)"
+   ]
+  },
+  "law26_2007": {
+   "title": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "doc_date": "2007",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "archive_date": "2026-11-30",
+   "check": [
+    "Lease Contract"
+   ]
+  },
+  "law33_2008": {
+   "title": "Law No. (33) of 2008 Amending Law No. (26) of 2007 (text of the amended law)",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+   "doc_date": "2008",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+   "archive_date": "2026-11-30",
+   "check": [
+    "no less than ninety (90) days before the date on which the Lease Contract expires",
+    "twelve (12) months"
+   ]
+  },
+  "rdc": {
+   "title": "Rental Disputes Center",
+   "publisher": "Dubai Land Department",
+   "url": "https://rdc.gov.ae/en/",
+   "doc_date": null,
+   "language": "English and Arabic",
+   "checked": "2026-12-17",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "note": "Opened in a browser on 2026-12-17 (scripts cannot reach it). The site lists the services (amicable settlement, lawsuits, contestations, execution); its filing fees were not readable there, so no fee is given here."
+  }
+ }
+}

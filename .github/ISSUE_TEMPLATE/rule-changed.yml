@@ -1,0 +1,31 @@
+name: A rule changed or an answer looks wrong
+description: A fee, cap, period or notice that differs from the official source, a source page that moved, or a skill answer that looks wrong.
+title: "[rule] "
+labels: ["rule"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please link the official page or law that shows the current rule.
+        Do not post your contract, names, addresses or other personal details here; issues are public.
+  - type: input
+    id: record
+    attributes:
+      label: Rule id or skill
+      description: For example "rent.eviction_notice" (see data/rules.csv) or the skill and command you ran.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Link to the authority's page or the law, and the date you read it.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it says now
+      description: The rule as the source states it, and since when it applies if the source says so.
+    validations:
+      required: true

@@ -1,0 +1,22 @@
+{
+ "about": "Rules used by the dubai-dld-open-data skill, copied from the files in data/ by tools/build.py. Do not edit here.",
+ "credit": "Source: Taza (https://taza.ae), dubai-property-skills, CC BY 4.0",
+ "rules": [],
+ "sources": {
+  "dld_real_estate_data": {
+   "title": "Open Data: Real Estate Data (transactions, rents, projects and more, with CSV download)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Download as CSV",
+    "For previous year data kindly visit data.dubai"
+   ]
+  }
+ }
+}

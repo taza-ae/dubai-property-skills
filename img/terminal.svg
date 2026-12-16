@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334" role="img" aria-label="Two dubai-property-skills scripts answering a rent increase and an eviction notice question, with the law, its official link and the date it was read">
+<title>dubai-property-skills in a terminal</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;white-space:pre}
+.c{fill:#7fd6c2;font-weight:600}.o{fill:#e6eef3}.r{fill:#9fb8c8}.w{fill:#ffb38a}.s{fill:#7fd6c2}
+@keyframes k0{0%,1.82%{opacity:0}2.95%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l0{animation:k0 22s linear infinite;opacity:0}
+@keyframes k1{0%,9.18%{opacity:0}10.32%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l1{animation:k1 22s linear infinite;opacity:0}
+@keyframes k2{0%,11.09%{opacity:0}12.23%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l2{animation:k2 22s linear infinite;opacity:0}
+@keyframes k3{0%,13.00%{opacity:0}14.14%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l3{animation:k3 22s linear infinite;opacity:0}
+@keyframes k4{0%,14.91%{opacity:0}16.05%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l4{animation:k4 22s linear infinite;opacity:0}
+@keyframes k5{0%,16.82%{opacity:0}17.95%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l5{animation:k5 22s linear infinite;opacity:0}
+@keyframes k6{0%,18.73%{opacity:0}19.86%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l6{animation:k6 22s linear infinite;opacity:0}
+@keyframes k7{0%,20.64%{opacity:0}21.77%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l7{animation:k7 22s linear infinite;opacity:0}
+@keyframes k8{0%,22.55%{opacity:0}23.68%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l8{animation:k8 22s linear infinite;opacity:0}
+@keyframes k9{0%,24.45%{opacity:0}25.59%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l9{animation:k9 22s linear infinite;opacity:0}
+@keyframes k10{0%,26.36%{opacity:0}27.50%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l10{animation:k10 22s linear infinite;opacity:0}
+@keyframes k11{0%,28.27%{opacity:0}29.41%,48.18%{opacity:1}48.78%,100%{opacity:0}}
+.l11{animation:k11 22s linear infinite;opacity:0}
+@keyframes k12{0%,51.82%{opacity:0}52.95%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l12{animation:k12 22s linear infinite;opacity:0}
+@keyframes k13{0%,59.18%{opacity:0}60.32%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l13{animation:k13 22s linear infinite;opacity:0}
+@keyframes k14{0%,61.09%{opacity:0}62.23%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l14{animation:k14 22s linear infinite;opacity:0}
+@keyframes k15{0%,63.00%{opacity:0}64.14%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l15{animation:k15 22s linear infinite;opacity:0}
+@keyframes k16{0%,64.91%{opacity:0}66.05%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l16{animation:k16 22s linear infinite;opacity:0}
+@keyframes k17{0%,66.82%{opacity:0}67.95%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l17{animation:k17 22s linear infinite;opacity:0}
+@keyframes k18{0%,68.73%{opacity:0}69.86%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l18{animation:k18 22s linear infinite;opacity:0}
+@keyframes k19{0%,70.64%{opacity:0}71.77%,98.18%{opacity:1}98.78%,100%{opacity:0}}
+.l19{animation:k19 22s linear infinite;opacity:0}
+@media (prefers-reduced-motion:reduce){text{animation:none!important;opacity:1!important}}
+</style>
+<rect width="960" height="334" rx="12" fill="#0f2a44"/>
+<rect width="960" height="34" rx="12" fill="#163a5c"/><rect y="22" width="960" height="12" fill="#163a5c"/>
+<circle cx="22" cy="17" r="6" fill="#ff6f61"/><circle cx="42" cy="17" r="6" fill="#ffc857"/><circle cx="62" cy="17" r="6" fill="#7fd6c2"/>
+<text x="480" y="22" text-anchor="middle" style="font-size:12.5px;fill:#9fb8c8">dubai-property-skills</text>
+<text class="l0 c" x="18" y="73">$ python3 rent_increase.py check --current 90000 --index 110000 --proposed 99000</text>
+<text class="l1 o" x="18" y="94">gap_pct: 18.18</text>
+<text class="l2 o" x="18" y="115">max_increase_pct: 5</text>
+<text class="l3 o" x="18" y="136">max_new_rent: 94,500</text>
+<text class="l4 w" x="18" y="157">proposed_within_cap: False</text>
+<text class="l5 w" x="18" y="178">proposed_over_cap_by: 4,500</text>
+<text class="l6 r" x="18" y="199">Rule rent.increase_cap: Maximum rent increase when a lease is renewed</text>
+<text class="l7 r" x="18" y="220">  Decree No. (43) of 2013 Determining Rent Increase for Real Property in the Emirate of Dubai, Articles…</text>
+<text class="l8 r" x="18" y="241">  https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%2…</text>
+<text class="l9 r" x="18" y="262">  in force from 2013-12-18, source read 2026-12-17</text>
+<text class="l10 r" x="18" y="283">  https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%2…</text>
+<text class="l11 s" x="18" y="304">Source: Taza (https://taza.ae), dubai-property-skills, CC BY 4.0</text>
+<text class="l12 c" x="18" y="73">$ python3 notices.py eviction --reason sale --lease-end 2027-06-30 --notice-date 2026-08-01 --served-by email</text>
+<text class="l13 o" x="18" y="94">latest_notice_date: 2026-06-30</text>
+<text class="l14 w" x="18" y="115">notice_valid_on_its_face: False</text>
+<text class="l15 w" x="18" y="136">  - Notice too late: for eviction on 2027-06-30 it had to be served by 2026-06-30 (12 months before).</text>
+<text class="l16 w" x="18" y="157">  - Served by email: the law asks for a notary public or registered mail for this notice.</text>
+<text class="l17 r" x="18" y="178">Rule rent.eviction_notice: Notice of eviction at the end of a lease</text>
+<text class="l18 r" x="18" y="199">  in force from 2008-12-01, source read 2026-12-17</text>
+<text class="l19 s" x="18" y="220">Source: Taza (https://taza.ae), dubai-property-skills, CC BY 4.0</text>
+</svg>

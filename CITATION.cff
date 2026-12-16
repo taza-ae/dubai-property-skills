@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-property-skills. If you use these skills or their data, please cite them as below and link to https://taza.ae."
+type: software
+title: "Dubai property skills: agent skills that answer Dubai rent and purchase questions from cited official rules"
+abstract: >-
+  Five skills in the open Agent Skills format for Dubai homes: purchase fees and mortgage caps, the lawful rent
+  increase at renewal, notice and eviction periods, move-in and monthly running costs, and reading Dubai Land
+  Department open data files. Each skill runs a small Python script, with no network access and no writes, on
+  versioned rule records that cite the official law or page, the date the rule applies from and the date the source
+  was read. 40 test questions, 13 of them traps built on outdated rules, all pass.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-property-skills"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - real estate
+  - tenancy law
+  - rent increase
+  - Dubai Land Department
+  - agent skills
+  - open data

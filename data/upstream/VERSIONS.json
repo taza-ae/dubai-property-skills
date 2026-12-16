@@ -1,0 +1,237 @@
+{
+ "about": "Where each file in data/upstream/ was copied from. Re-run work/assemble.py to refresh.",
+ "files": [
+  {
+   "file": "data/upstream/property-rules.json",
+   "repo": "https://github.com/taza-ae/dubai-property-rules",
+   "commit": "3f3774e72b175332ba3e4ce369d2c7e2a3aeb6f1",
+   "path": "python/dubai_property_rules/rules.json",
+   "sha256_upstream": "08e97401db3ddc027299dfdc9c0c18a85202386bd63edbd574f5f00937161008",
+   "changed_here": "sources: 'checked' set to 2026-12-17 where re-read"
+  },
+  {
+   "file": "data/upstream/running-costs.json",
+   "repo": "https://github.com/taza-ae/dubai-home-running-costs",
+   "commit": "c0f6532cc0709c7223180ce056493f2cbb4a87bb",
+   "path": "python/dubai_home_running_costs/data.json",
+   "sha256_upstream": "7b02a2629138f07006a3662e5543d104de80e1681cc8d59b769889b7ae84c161",
+   "changed_here": "sources: 'checked' set to 2026-12-17 where re-read"
+  },
+  {
+   "file": "data/upstream/codes/contract_reg_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/contract_reg_type.csv",
+   "sha256_upstream": "5a4d0ded780a460bb55a7a50cc5cbeb301f9cd13e9b0d410477e92dbe7959cce",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/dm_building_usage.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/dm_building_usage.csv",
+   "sha256_upstream": "0dbf260a4b042ce78cbc01d717249aa02f9972f7f488235b92fe175284674812",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/dm_community.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/dm_community.csv",
+   "sha256_upstream": "81cbf420ef4c97061c8fde5ba78e92d6af7eabf489291701419faab754701a75",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/ejari_bus_property_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/ejari_bus_property_type.csv",
+   "sha256_upstream": "9a6279637fb6f37ff1644249a5f6c3d1885d527e14f1c6851b117e2d6e2b60bc",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/ejari_property_sub_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/ejari_property_sub_type.csv",
+   "sha256_upstream": "0e4fa57e22e35f030cfcd13d2d278e1bcaf0e9723b62c2f28e92ddd9ca92477b",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/ejari_property_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/ejari_property_type.csv",
+   "sha256_upstream": "e3156f365a2618549c3d7637895802625fd1cfa13b4c068223ad45ef603e43ce",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/has_parking.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/has_parking.csv",
+   "sha256_upstream": "501306c3ada9bbc00a5929eccfa637e1ef806bbe08702b3eae99bf3f8c21ed61",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/is_free_hold.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/is_free_hold.csv",
+   "sha256_upstream": "4b029c02a05e716b4b0792b69e7aa8a20e6bb6f16934536ab0a9e6746ad2ba26",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/land_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/land_type.csv",
+   "sha256_upstream": "268360f6636e4c81eeb084b3f2b782876f3a064185c4e4bc0ed962bddc9d222a",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/parking_allocation_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/parking_allocation_type.csv",
+   "sha256_upstream": "9563b91b8af9131d60a2096a357fd75848aa0704bfe9c691bc76783256f2f1ff",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/procedure.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/procedure.csv",
+   "sha256_upstream": "bb225c9ea03846f71a2fd826a6f817ee01076430aca9db19926f33b89f4a0455",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/project_classification.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/project_classification.csv",
+   "sha256_upstream": "d7a240a51ad53e5c540be610269215debdf23fee31ad920a204868b67aff6c56",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/project_status.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/project_status.csv",
+   "sha256_upstream": "99e22fa8b41de9e0ebca566d21364497d06be8e9bd2266e4d68dedcc30f86e29",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/project_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/project_type.csv",
+   "sha256_upstream": "df378c6f94e83a5b5b86d42440ac7b6d66718c2d30f307a373ad5d5c8a648444",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/property_sub_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/property_sub_type.csv",
+   "sha256_upstream": "aff60d12baa0be0df263bf2dc7352edd736e8fbbe19e822eee733cc48958fe80",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/property_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/property_type.csv",
+   "sha256_upstream": "3ffa5eafe5dc47809923b939dd5bb3bc4a591993526ed34699000c618cc1ed27",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/property_usage.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/property_usage.csv",
+   "sha256_upstream": "810ff8071a5486a6b65a43a8d34f6cc981d57db093458d8cdadf74cff4b8e9d8",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/reg_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/reg_type.csv",
+   "sha256_upstream": "0a407cbae35d8bc1b7b48178262096cad0d83d08b0489bfc906ae6bf737d5429",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/rooms.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/rooms.csv",
+   "sha256_upstream": "7144f05b67dfc1a9e11f0fa07269b4e3dcf24637b846eba74fd9d8009ea18672",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/service_category.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/service_category.csv",
+   "sha256_upstream": "3e655ba44f13388d61291000910c0ad009a822a3d31f50d162749bf38b4f9568",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/service_charge_usage.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/service_charge_usage.csv",
+   "sha256_upstream": "6adb5223e8aac2dbb62362e964b73e50d07e01b19b8cf927de390aa9c0f3fc39",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/tenant_type.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/tenant_type.csv",
+   "sha256_upstream": "096d14562ad7dc9004e7d9365a06fae23f8a04864346fb8fb7a0c82866f2de45",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/trans_group.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/trans_group.csv",
+   "sha256_upstream": "b088d939a82656d894de0d40023401cc30e7058fcafeca87c30611f034ac3d02",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/valuation_status.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/valuation_status.csv",
+   "sha256_upstream": "e128766418eea394a79b72a1051ec841a0bba3bcd49758d960ef84cc3a2bfbc2",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/codes/zoning_authority.csv",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "codes/zoning_authority.csv",
+   "sha256_upstream": "51a444d692377be1277dae7fa375cb924e52e56812e0c09451abd1b9a637925f",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/schema/transactions.json",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "schema/transactions.json",
+   "sha256_upstream": "e05bca11de2d803d5c12bf5d75f9dd735601feb1e71b66e59d719b8ec91061a5",
+   "changed_here": null
+  },
+  {
+   "file": "data/upstream/schema/rent_contracts.json",
+   "repo": "https://github.com/taza-ae/dubai-property-codes",
+   "commit": "2917973d9740dadd370e0b41caaa73046ddf1d4a",
+   "path": "schema/rent_contracts.json",
+   "sha256_upstream": "b0d5077b9c52c083b66dc307bffbf9f58dbcecb2e0d1d7c711afc648c7d32870",
+   "changed_here": null
+  }
+ ]
+}

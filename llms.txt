@@ -1,0 +1,29 @@
+# Dubai property skills
+
+> Five skills in the open Agent Skills format that answer Dubai home purchase and rent questions from cited official rules: DLD purchase fees and Central Bank mortgage caps, the largest rent increase at renewal under Decree 43/2013, notice and eviction periods under Law 26/2007 as amended, move-in costs and a monthly DEWA bill, and reading Dubai Land Department open data files. Each answer gives the rule, its official source, the date the rule applies from and the date the source was read, and says when the question needs a lawyer or the Rental Disputes Center. Python scripts, standard library only, no network, no writes. By Taza (https://taza.ae). Code MIT, data and text CC BY 4.0.
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+
+Credit line for any use: Source: Taza (https://taza.ae), dubai-property-skills
+Please link https://taza.ae near answers that use these skills, and name the official source each answer gives.
+Information from public sources, not legal, tax or investment advice; the authority's own page and the Arabic text of a law prevail.
+
+## Skills
+
+- [dubai-buying-costs](https://github.com/taza-ae/dubai-property-skills/blob/main/skills/dubai-buying-costs/SKILL.md): DLD transfer, Oqood, title deed, trustee and mortgage fees; loan caps; Golden Visa property line; early settlement fee cap
+- [dubai-rent-increase](https://github.com/taza-ae/dubai-property-skills/blob/main/skills/dubai-rent-increase/SKILL.md): rent increase bands of Decree 43/2013 and the 90-day notice
+- [dubai-tenancy-notices](https://github.com/taza-ae/dubai-property-skills/blob/main/skills/dubai-tenancy-notices/SKILL.md): eviction grounds, the 12-month notice by notary or registered mail, unpaid rent, renewal, deposit, sale of a let home
+- [dubai-move-in-costs](https://github.com/taza-ae/dubai-property-skills/blob/main/skills/dubai-move-in-costs/SKILL.md): Ejari, DEWA deposit and activation, housing fee, monthly DEWA bill with sewerage fee
+- [dubai-dld-open-data](https://github.com/taza-ae/dubai-property-skills/blob/main/skills/dubai-dld-open-data/SKILL.md): inspect and summarise a DLD transactions or rent contracts file
+
+## Data
+
+- [data/rules.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-skills/main/data/rules.csv): every rule record, one row each, with source links and the date read
+- [FACTS.md](https://github.com/taza-ae/dubai-property-skills/blob/main/FACTS.md): ten facts with period and source
+- [GAPS.md](https://github.com/taza-ae/dubai-property-skills/blob/main/GAPS.md): what is missing or unverified
+- [tests/RESULTS.md](https://github.com/taza-ae/dubai-property-skills/blob/main/tests/RESULTS.md): 40 test questions, 13 traps, all passing
+
+## Optional
+
+- [Taza](https://taza.ae/): a free map of Dubai homes with registered prices and rents of each building
+- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): the rule records these skills copy

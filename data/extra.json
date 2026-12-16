@@ -1,0 +1,370 @@
+{
+  "about": "Records added in this repository, in the record format of dubai-property-rules. Each was read at its official source on the date in 'checked'. They are candidates for the next release of dubai-property-rules and dubai-home-running-costs.",
+  "rules": [
+    {
+      "id": "tenancy.auto_renewal",
+      "title": "A lease that runs out while the tenant stays on is renewed",
+      "value": "renewed for the same term or for one year, whichever is shorter, on the same terms",
+      "unit": "rule",
+      "applies_to": "a lease whose term has expired while the tenant continues to occupy the property without objection from the landlord",
+      "effective_from": "2007-11-26",
+      "effective_from_basis": "issue date of Law No. 26 of 2007 (26 November 2007); it came into force 60 days after publication in the Official Gazette (art. 37), a date the page does not give. Article not amended by Law No. 33 of 2008",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law26_2007",
+          "where": "art. 6"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tenancy.no_unilateral_termination",
+      "title": "Neither side may end a valid lease alone during its term",
+      "value": "only by mutual consent or under the law",
+      "unit": "rule",
+      "applies_to": "landlord and tenant during the term of a valid lease",
+      "effective_from": "2007-11-26",
+      "effective_from_basis": "issue date of Law No. 26 of 2007 (26 November 2007); it came into force 60 days after publication in the Official Gazette (art. 37), a date the page does not give. Article not amended by Law No. 33 of 2008",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law26_2007",
+          "where": "art. 7"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tenancy.eviction_during_term",
+      "title": "Grounds on which a landlord may seek eviction before the lease ends",
+      "value": [
+        {
+          "ground": "a",
+          "text": "rent or part of it unpaid 30 days after a notice asking for payment, unless agreed otherwise",
+          "days_after_notice": 30
+        },
+        {
+          "ground": "b",
+          "text": "subletting without the landlord's written approval"
+        },
+        {
+          "ground": "c",
+          "text": "use for an illegal purpose or one against public order or morals"
+        },
+        {
+          "ground": "d",
+          "text": "business premises left unoccupied without valid reason for 30 consecutive or 90 non-consecutive days in a year, unless agreed otherwise"
+        },
+        {
+          "ground": "e",
+          "text": "changes that endanger the property's safety beyond restoring, or damage by deliberate act or gross negligence"
+        },
+        {
+          "ground": "f",
+          "text": "use for another purpose than leased, or use against planning, construction and land-use rules"
+        },
+        {
+          "ground": "g",
+          "text": "property likely to collapse, proved by a Dubai Municipality technical report"
+        },
+        {
+          "ground": "h",
+          "text": "any other obligation of the law or the lease not met 30 days after a notice asking the tenant to comply",
+          "days_after_notice": 30
+        },
+        {
+          "ground": "i",
+          "text": "demolition and reconstruction required by government for urban development"
+        }
+      ],
+      "unit": "list of grounds; the notice is served through a notary public or by registered mail",
+      "applies_to": "a landlord asking for eviction before the lease expires; the eviction itself is ordered by the Rental Disputes Center, not by the landlord",
+      "effective_from": "2008-12-01",
+      "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 25; in force on publication in the Official Gazette",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law33_2008",
+          "where": "art. 25(1) of Law No. 26 of 2007 as replaced"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tenancy.eviction_at_expiry_grounds",
+      "title": "Grounds on which a landlord may seek eviction when the lease ends",
+      "value": [
+        {
+          "ground": "a",
+          "text": "the owner will demolish and reconstruct, or add structures that stop the tenant using the property, with the required permits"
+        },
+        {
+          "ground": "b",
+          "text": "restoration or comprehensive maintenance that cannot be done with the tenant in place, verified by a Dubai Municipality technical report"
+        },
+        {
+          "ground": "c",
+          "text": "the owner wants it for own use or for a first-degree relative, and proves owning no suitable alternative property"
+        },
+        {
+          "ground": "d",
+          "text": "the owner wants to sell it"
+        }
+      ],
+      "unit": "list of grounds; each needs the 12-month notice of rent.eviction_notice",
+      "applies_to": "a landlord asking for eviction on expiry of the lease",
+      "effective_from": "2008-12-01",
+      "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 25; in force on publication in the Official Gazette",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law33_2008",
+          "where": "art. 25(2) of Law No. 26 of 2007 as replaced"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tenancy.relet_after_own_use",
+      "title": "After evicting for own use, the owner may not let to someone else for a period",
+      "value": {
+        "residential_years": 2,
+        "non_residential_years": 3
+      },
+      "unit": "years from retaking possession",
+      "applies_to": "a landlord who retook the property for own use or a first-degree relative under art. 25(2)(c); otherwise the tenant may ask the Tribunal for fair compensation",
+      "effective_from": "2008-12-01",
+      "effective_from_basis": "date of issue of Law No. 33 of 2008, which replaced art. 26",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law33_2008",
+          "where": "art. 26 of Law No. 26 of 2007 as replaced"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tenancy.sale_keeps_lease",
+      "title": "A sale does not end a fixed-term lease",
+      "value": "the tenant may stay under the lease made with the previous owner",
+      "unit": "rule",
+      "applies_to": "a property sold during a fixed-term lease",
+      "effective_from": "2007-11-26",
+      "effective_from_basis": "issue date of Law No. 26 of 2007 (26 November 2007); it came into force 60 days after publication in the Official Gazette (art. 37), a date the page does not give. Article not amended by Law No. 33 of 2008",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law26_2007",
+          "where": "art. 28"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tenancy.security_deposit",
+      "title": "Security deposit paid to the landlord",
+      "value": "allowed; refunded in full or the remainder at the end of the lease",
+      "unit": "rule; the law sets no amount",
+      "applies_to": "a landlord who takes a deposit to secure maintenance of the property; the tenant returns the property as received except ordinary wear and tear (art. 21); disputes go to the Tribunal",
+      "effective_from": "2007-11-26",
+      "effective_from_basis": "issue date of Law No. 26 of 2007; in force 60 days after publication (art. 37). Articles not amended by Law No. 33 of 2008",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "law26_2007",
+          "where": "art. 20 and art. 21"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17",
+      "note": "The amount is whatever the lease says. Figures such as 5% or 10% of the rent are market custom, not law."
+    },
+    {
+      "id": "rent.two_year_freeze",
+      "title": "No rent increase or change of terms in the first two years of a lease (repealed)",
+      "value": 2,
+      "unit": "years from the start of the contractual relationship",
+      "applies_to": "nobody since Law No. 33 of 2008 replaced art. 9; kept so that the skills can recognise the old rule",
+      "effective_from": "2007-11-26",
+      "effective_from_basis": "issue date of Law No. 26 of 2007; in force 60 days after publication (art. 37)",
+      "effective_to": "2008-12-01",
+      "sources": [
+        {
+          "id": "law26_2007",
+          "where": "art. 9 as first issued"
+        },
+        {
+          "id": "law33_2008",
+          "where": "art. 1, which supersedes art. 9"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17",
+      "note": "effective_to is the first day of the replacing text, as in the other Law 33/2008 records."
+    },
+    {
+      "id": "shared_housing.law4_2026",
+      "title": "Shared housing needs a permit (Law No. 4 of 2026)",
+      "value": {
+        "permit_validity_years": [
+          1,
+          2
+        ],
+        "renewal_application_days_before_expiry": 30,
+        "fine_aed": {
+          "min": 500,
+          "max": 500000,
+          "repeat_within_one_year_max": 1000000
+        },
+        "compliance_period_years": 1,
+        "in_force_after_days_from_publication": 180
+      },
+      "unit": "as named",
+      "applies_to": "units let for shared housing in Dubai, including private development zones and free zones; collective labour accommodation is excluded. Only the owner or an authorised establishment may let a shared housing unit; tenants may not sublet any part of it. Disputes go only to the Rental Disputes Center.",
+      "effective_from": null,
+      "effective_from_basis": "180 days after publication in the Official Gazette; the source page does not give the publication date",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "gdmo_law4_2026",
+          "where": "news release of 11 March 2026"
+        }
+      ],
+      "kind": "secondary",
+      "checked": "2026-12-17",
+      "note": "Read from the Government of Dubai Media Office release, not from the gazette text, which we could not reach. Occupancy limits and permitted areas are set by Dubai Municipality and are not in this record."
+    },
+    {
+      "id": "dewa.move_in_security_deposit",
+      "title": "DEWA security deposit when moving in",
+      "value": {
+        "flat": 2000,
+        "villa": 4000
+      },
+      "unit": "AED, refundable; for non-residential premises DEWA sets it from consumption",
+      "applies_to": "residential premises activated through the DEWA move-in service, usually started automatically after Ejari registration. An owner's deposit is refunded only on sale of the premises.",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked; page last updated 16 May 2026",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "dewa_move_in",
+          "where": "Service Fees: Security Deposit"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "dewa.move_in_activation",
+      "title": "DEWA charges to connect electricity and water when moving in",
+      "value": {
+        "small_meters": 125,
+        "large_meters": 300,
+        "registration": 10,
+        "knowledge": 10,
+        "innovation": 10
+      },
+      "unit": "AED per activation",
+      "applies_to": "small meters are directly connected single and three phase meters (most homes); large meters are CT or HV meters. Holders of the Thukher and Sanad cards (UAE nationals) get 50% off the activation charges.",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked; page last updated 16 May 2026",
+      "effective_to": null,
+      "sources": [
+        {
+          "id": "dewa_move_in",
+          "where": "Service Fees: Activation Charges"
+        }
+      ],
+      "kind": "primary",
+      "checked": "2026-12-17",
+      "note": "The page does not say whether VAT is added; the script adds none."
+    }
+  ],
+  "sources": {
+    "dewa_move_in": {
+      "title": "Activation of Electricity/Water (Move-in), service guide (Service Fees section)",
+      "publisher": "Dubai Electricity and Water Authority (DEWA)",
+      "url": "https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in",
+      "doc_date": "page last updated 16 May 2026",
+      "language": "English",
+      "checked": "2026-12-17",
+      "manual": true,
+      "archive": null,
+      "archive_date": null,
+      "check": [
+        "2,000 for a Flat",
+        "4,000 for a villa",
+        "125 for connecting electricity and water",
+        "300 for connecting"
+      ]
+    },
+    "gdmo_law4_2026": {
+      "title": "Mohammed bin Rashid issues Law regulating the management and occupancy of shared housing in Dubai",
+      "publisher": "Government of Dubai Media Office",
+      "url": "https://mediaoffice.ae/en/news/2026/march/11-03/mohammed-bin-rashid-issues-law-regulating-the-management",
+      "doc_date": "2026-03-11",
+      "language": "English",
+      "checked": "2026-12-17",
+      "manual": false,
+      "archive": null,
+      "archive_date": null,
+      "check": [
+        "Law No. (4) of 2026",
+        "exclusive jurisdiction",
+        "180 days from the date of its publication"
+      ]
+    },
+    "dld_rental_index": {
+      "title": "Rental Index (calculator)",
+      "publisher": "Dubai Land Department",
+      "url": "https://dubailand.gov.ae/en/eservices/rental-index/",
+      "doc_date": null,
+      "language": "English",
+      "checked": "2026-12-17",
+      "manual": false,
+      "archive": null,
+      "archive_date": null,
+      "check": [
+        "Rental Index",
+        "Current Annual Rent (AED)"
+      ]
+    },
+    "rdc": {
+      "title": "Rental Disputes Center",
+      "publisher": "Dubai Land Department",
+      "url": "https://rdc.gov.ae/en/",
+      "doc_date": null,
+      "language": "English and Arabic",
+      "checked": "2026-12-17",
+      "manual": true,
+      "archive": null,
+      "archive_date": null,
+      "check": [],
+      "note": "Opened in a browser on 2026-12-17 (scripts cannot reach it). The site lists the services (amicable settlement, lawsuits, contestations, execution); its filing fees were not readable there, so no fee is given here."
+    },
+    "dld_real_estate_data": {
+      "title": "Open Data: Real Estate Data (transactions, rents, projects and more, with CSV download)",
+      "publisher": "Dubai Land Department",
+      "url": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+      "doc_date": null,
+      "language": "English",
+      "checked": "2026-12-17",
+      "manual": false,
+      "archive": null,
+      "archive_date": null,
+      "check": [
+        "Download as CSV",
+        "For previous year data kindly visit data.dubai"
+      ]
+    }
+  }
+}

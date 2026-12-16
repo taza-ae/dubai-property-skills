@@ -1,0 +1,63 @@
+{
+  "name": "dubai-property-skills",
+  "github": "taza-ae/dubai-property-skills",
+  "doi": "",
+  "title": "Dubai Property Rules for AI Assistants, with Tests",
+  "subtitle": "Purchase fees, rent increase, notices, move-in costs, with official sources",
+  "pretty_name": "Dubai property skills: rules and test questions",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "data/rules.csv",
+    "data/rules.json",
+    "tests/questions.json",
+    "FACTS.md",
+    "GAPS.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "kaggle_exclude": [],
+  "hf_images": [],
+  "cover": [
+    ".github/social-preview.png",
+    ".github/social-preview.jpg",
+    "img/cover.webp"
+  ],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "real-estate",
+    "tenancy-law",
+    "rent",
+    "mortgage",
+    "legal",
+    "agent-skills",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {
+      "config_name": "rules",
+      "data_files": "data/rules.csv",
+      "default": true
+    }
+  ],
+  "kaggle_keywords": [
+    "real estate",
+    "law",
+    "finance",
+    "tabular",
+    "asia"
+  ],
+  "notebook_title": "Dubai property skills: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-property-skills"
+}

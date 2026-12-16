@@ -1,0 +1,794 @@
+{
+ "about": "Rules used by the dubai-move-in-costs skill, copied from the files in data/ by tools/build.py. Do not edit here.",
+ "credit": "Source: Taza (https://taza.ae), dubai-property-skills, CC BY 4.0",
+ "rules": [
+  {
+   "id": "ejari.registration_fee",
+   "title": "Fee for registering or renewing a tenancy contract (Ejari)",
+   "value": {
+    "online": {
+     "registration": 100,
+     "knowledge": 10,
+     "innovation": 10,
+     "service_partner": 55,
+     "vat": 2.75,
+     "total": 177.75
+    },
+    "trustee_centre": {
+     "registration": 100,
+     "knowledge": 10,
+     "innovation": 10,
+     "service_partner": 95,
+     "vat": 4.75,
+     "total": 220
+    }
+   },
+   "unit": "AED per contract",
+   "applies_to": "online: through the Dubai REST app or the DLD website; trustee_centre: at a Real Estate Services Trustee centre",
+   "effective_from": null,
+   "effective_from_basis": "not stated on the page; in force when checked",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "For a trustee centre the page gives the service partners' fee as 'AED 95 + VAT' and the total as AED 220; the parts add up to 219.75. The total is the page's own figure.",
+   "topic": "rent",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-property-rules"
+  },
+  {
+   "id": "dewa.electricity_slabs",
+   "title": "Electricity slab tariff, residential and commercial",
+   "value": [
+    {
+     "up_to_kwh": 2000,
+     "aed_per_kwh": 0.23
+    },
+    {
+     "up_to_kwh": 4000,
+     "aed_per_kwh": 0.28
+    },
+    {
+     "up_to_kwh": 6000,
+     "aed_per_kwh": 0.32
+    },
+    {
+     "up_to_kwh": null,
+     "aed_per_kwh": 0.38
+    }
+   ],
+   "unit": "AED per kWh, charged band by band on the month's consumption (the first 2,000 kWh at 0.23, the next 2,000 at 0.28, and so on)",
+   "applies_to": "residential and commercial electricity accounts of DEWA (industrial accounts have two slabs: 0.23 up to 10,000 kWh and 0.38 above)",
+   "effective_from": "2011-01-01",
+   "effective_from_basis": "every archived copy of the page since October 2019 shows these four slabs (in fils until 2025: 23, 28, 32, 38); the October 2019 copy dates the tariff decision of the Supreme Council of Energy to 1 January 2011",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Electricity Tariff, Residential/Commercial"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copy of 24 October 2019, first paragraph and slab table"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's own calculator charges 2,500 kWh as 2,000 × 0.23 + 500 × 0.28 = AED 600.00 before fuel surcharge and VAT (checked by hand on 13 December 2026).",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_fuel_surcharge",
+   "title": "Fuel surcharge on electricity",
+   "value": 0.065,
+   "unit": "AED per kWh (6.5 fils)",
+   "applies_to": "every kWh, on top of the slab tariff",
+   "effective_from": "2019-10-01",
+   "effective_from_basis": "the earliest archived copy of the tariff page (24 October 2019) gives this value for October 2019; the page says a fuel surcharge has applied since 1 January 2011 but older values are not on it",
+   "effective_to": "2021-01-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of October 2019 to October 2020"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Last seen on the copy for October 2020; the next copy is for January 2021. The month of change in between is not on any archived copy. Month by month: tables/dewa_fuel_surcharge.csv.",
+   "topic": "electricity",
+   "_until": "2021-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_fuel_surcharge",
+   "title": "Fuel surcharge on electricity",
+   "value": 0.05,
+   "unit": "AED per kWh (5 fils)",
+   "applies_to": "every kWh, on top of the slab tariff",
+   "effective_from": "2021-01-01",
+   "effective_from_basis": "first archived copy that shows it is labelled January 2021 (no copy for November and December 2020)",
+   "effective_to": "2022-08-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of January 2021 to July 2022"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Last seen for July 2022; the copy for August 2022 shows 6.0 fils.",
+   "topic": "electricity",
+   "_until": "2022-08-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_fuel_surcharge",
+   "title": "Fuel surcharge on electricity",
+   "value": 0.06,
+   "unit": "AED per kWh (6 fils)",
+   "applies_to": "every kWh, on top of the slab tariff",
+   "effective_from": "2022-08-01",
+   "effective_from_basis": "first archived copy that shows it is labelled August 2022; the copy for July 2022 still shows 5.0 fils",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Fuel Surcharge - December 2026"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of August 2022 to December 2026"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "The surcharge is published month by month. It has been 6 fils (AED 0.060) on every archived month from August 2022 to December 2026. Calculators that still use 6.5 fils show the 2019–2020 value.",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.electricity_meter_service_charge",
+   "title": "Meter service charge, electricity",
+   "value": {
+    "type_1": 5,
+    "type_2": 6,
+    "type_3": 35
+   },
+   "unit": "AED per meter for each monthly bill, by meter type (the page gives the figures by meter type, without a unit or period)",
+   "applies_to": "each electricity meter; the page does not say which meters are type 1, 2 or 3",
+   "effective_from": "2025-05-23",
+   "effective_from_basis": "in force by this date: the earliest archived copy of the tariff page that lists the charge is of 23 May 2025; the copy of 20 January 2025 does not list it",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Electricity Tariff, Meter Service Charge"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copy of 23 May 2025"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's tariff calculator leaves this charge out. We read the figures as AED a month because DEWA bills monthly; the page itself does not say so. dewa_bill() adds it only when asked (include_meter_charges=True), using type 1 unless told otherwise.",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.vat",
+   "title": "VAT on DEWA electricity and water charges",
+   "value": 0.05,
+   "unit": "share of the slab, fuel surcharge and meter charges",
+   "applies_to": "electricity and water charges on the DEWA bill",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked ('Note: 5% VAT is applicable on these tariffs'); UAE VAT began on 1 January 2018",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "note under each tariff table"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's calculator works out VAT separately for electricity and for water, each rounded to fils (half up).",
+   "topic": "electricity",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_slabs",
+   "title": "Water slab tariff, residential (imperial gallons)",
+   "value": [
+    {
+     "up_to": 6000,
+     "aed_per_unit": 0.035
+    },
+    {
+     "up_to": 12000,
+     "aed_per_unit": 0.04
+    },
+    {
+     "up_to": null,
+     "aed_per_unit": 0.046
+    }
+   ],
+   "unit": "AED per imperial gallon (3.5, 4.0 and 4.6 fils), band by band on the month's consumption in imperial gallons",
+   "measure": "imperial_gallon",
+   "applies_to": "residential water accounts of DEWA (commercial and industrial: the same prices with bands of 10,000 and 20,000 gallons)",
+   "effective_from": "2011-01-01",
+   "effective_from_basis": "every archived copy from October 2019 to January 2025 shows these slabs; the October 2019 copy dates the tariff decision to 1 January 2011",
+   "effective_to": "2025-03-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Water Tariff, Residential, copies of October 2019 to January 2025"
+    },
+    {
+     "id": "dewa_m3_news",
+     "where": "whole notice"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Replaced by the same prices per cubic metre from the March 2025 billing cycle.",
+   "topic": "water",
+   "_until": "2025-03-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_slabs",
+   "title": "Water slab tariff, residential (cubic metres)",
+   "value": [
+    {
+     "up_to": 27,
+     "aed_per_unit": 7.7
+    },
+    {
+     "up_to": 54,
+     "aed_per_unit": 8.8
+    },
+    {
+     "up_to": null,
+     "aed_per_unit": 10.12
+    }
+   ],
+   "unit": "AED per cubic metre, band by band on the month's consumption in m³ (the first 27 m³ at 7.70, the next 27 at 8.80, the rest at 10.12)",
+   "measure": "m3",
+   "applies_to": "residential water accounts of DEWA (commercial and industrial: the same prices with bands at 45 and 91 m³)",
+   "effective_from": "2025-03-01",
+   "effective_from_basis": "DEWA moved water to the cubic metre 'starting from the March 2025 billing cycle' (news of 9 February 2025)",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Water Tariff, Residential"
+    },
+    {
+     "id": "dewa_m3_news",
+     "where": "title and first paragraph"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "DEWA's calculator charges 30 m³ as 27 × 7.70 + 3 × 8.80 = AED 234.30 before fuel surcharge and VAT (checked by hand on 13 December 2026). 7.70 = 0.035 × 220, so the price per litre is unchanged; the band edges of 27 and 54 m³ are about 6,000 and 12,000 gallons.",
+   "topic": "water",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 0.006,
+   "unit": "AED per imperial gallon (0.6 fils)",
+   "measure": "imperial_gallon",
+   "applies_to": "every gallon, on top of the slab tariff",
+   "effective_from": "2019-10-01",
+   "effective_from_basis": "earliest archived copy (October 2019)",
+   "effective_to": "2021-01-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of October 2019 to October 2020"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Changes at the same time as the electricity surcharge on every archived copy.",
+   "topic": "water",
+   "_until": "2021-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 0.004,
+   "unit": "AED per imperial gallon (0.4 fils)",
+   "measure": "imperial_gallon",
+   "applies_to": "every gallon, on top of the slab tariff",
+   "effective_from": "2021-01-01",
+   "effective_from_basis": "first archived copy that shows it is labelled January 2021",
+   "effective_to": "2022-08-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of January 2021 to July 2022"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "water",
+   "_until": "2022-08-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 0.005,
+   "unit": "AED per imperial gallon (0.5 fils)",
+   "measure": "imperial_gallon",
+   "applies_to": "every gallon, on top of the slab tariff",
+   "effective_from": "2022-08-01",
+   "effective_from_basis": "first archived copy that shows it is labelled August 2022",
+   "effective_to": "2025-03-01",
+   "sources": [
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "Fuel Surcharge block, copies of August 2022 to January 2025"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "water",
+   "_until": "2025-03-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_fuel_surcharge",
+   "title": "Fuel surcharge on water",
+   "value": 1.1,
+   "unit": "AED per cubic metre",
+   "measure": "m3",
+   "applies_to": "every cubic metre, on top of the slab tariff",
+   "effective_from": "2025-03-01",
+   "effective_from_basis": "the unit changed with the March 2025 billing cycle; the first archived copy in cubic metres (May 2025) shows AED 1.100/m³, which is 0.5 fils × 220",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Fuel Surcharge - December 2026, Water"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copies of May 2025 to December 2026"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "water",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dewa.water_meter_service_charge",
+   "title": "Meter service charge, water",
+   "value": {
+    "type_1": 5,
+    "type_2": 7
+   },
+   "unit": "AED per meter for each monthly bill, by meter type (the page gives the figures by meter type, without a unit or period)",
+   "applies_to": "each water meter; the page does not say which meters are type 1 or 2",
+   "effective_from": "2025-05-23",
+   "effective_from_basis": "in force by this date: earliest archived copy that lists it (23 May 2025); the copy of 20 January 2025 does not",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_slab_tariff",
+     "where": "Water Tariff, Meter Service Charge"
+    },
+    {
+     "id": "dewa_slab_tariff_archive",
+     "where": "copy of 23 May 2025"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Left out of DEWA's calculator, and of dewa_bill() unless include_meter_charges=True.",
+   "topic": "water",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.01,
+    "private_network_dm": 0.01,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used, by how the unit is connected: to the public sewerage network, to a private network run by Dubai Municipality, or to a private network run by another entity",
+   "applies_to": "the occupant (owner, tenant or usufruct holder) of every real property unit connected to DEWA's water network or to a sewerage network, including special development zones and free zones such as the DIFC; not units occupied by UAE nationals (art. 2)",
+   "effective_from": "2015-03-01",
+   "effective_from_basis": "in force on 1 March 2015 (art. 10)",
+   "effective_to": "2025-01-01",
+   "sources": [
+    {
+     "id": "decree1_2015",
+     "where": "Articles (2), (3), (6) and (10)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Article 6: DEWA collects the fee in the manner Dubai Municipality sets.",
+   "topic": "sewerage",
+   "_until": "2025-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.015,
+    "private_network_dm": 0.015,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used",
+   "applies_to": "as in Decree No. 1 of 2015, which stays in force apart from the two amended amounts",
+   "effective_from": "2025-01-01",
+   "effective_from_basis": "Decree No. 47 of 2024, art. 1: 1.5 fils from 1 January 2025 to 31 December 2025",
+   "effective_to": "2026-01-01",
+   "sources": [
+    {
+     "id": "decree47_2024",
+     "where": "Article (1)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Decree 47/2024 amends items 1 and 2 of art. 3 of Decree 1/2015 (public network and private networks run by Dubai Municipality); item 3 (0.5 fils for private networks run by others) is unchanged.",
+   "topic": "sewerage",
+   "_until": "2026-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.02,
+    "private_network_dm": 0.02,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used",
+   "applies_to": "as in Decree No. 1 of 2015",
+   "effective_from": "2026-01-01",
+   "effective_from_basis": "Decree No. 47 of 2024, art. 1: 2.0 fils from 1 January 2026 to 31 December 2026",
+   "effective_to": "2027-01-01",
+   "sources": [
+    {
+     "id": "decree47_2024",
+     "where": "Article (1)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "topic": "sewerage",
+   "_until": "2027-01-01",
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_fee",
+   "title": "Sewerage fee per gallon of water used",
+   "value": {
+    "public_network": 0.028,
+    "private_network_dm": 0.028,
+    "private_network_other": 0.005
+   },
+   "unit": "AED per gallon of water used",
+   "applies_to": "as in Decree No. 1 of 2015",
+   "effective_from": "2027-01-01",
+   "effective_from_basis": "Decree No. 47 of 2024, art. 1: 2.8 fils from 1 January 2027, with no end date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "decree47_2024",
+     "where": "Article (1)"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Scheduled by decree. The 'checked' date is when we read the decree, before this step started.",
+   "topic": "sewerage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.sewerage_gallon",
+   "title": "Gallons in a cubic metre, for the sewerage fee",
+   "value": 219.969,
+   "unit": "imperial gallons per cubic metre (1 imperial gallon = 4.54609 litres)",
+   "applies_to": "converting DEWA water readings in m³ to the gallons of the sewerage decrees",
+   "effective_from": null,
+   "effective_from_basis": "a definition, not a rule: the decrees say 'gallon'; DEWA measured water in imperial gallons until the March 2025 billing cycle",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "decree1_2015",
+     "where": "Article (3)"
+    },
+    {
+     "id": "dewa_m3_news",
+     "where": "whole notice"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "None of the pages we read says how DEWA converts m³ bills into gallons for this fee. At 219.969 gallons a cubic metre the 2026 fee is about AED 4.40 per m³, more than half the price of the first water slab (AED 7.70).",
+   "topic": "sewerage",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "dm.housing_fee",
+   "title": "Housing fee",
+   "value": 0.05,
+   "unit": "share of the yearly rent; DEWA adds one twelfth of it to each monthly bill",
+   "applies_to": "tenants in Dubai, on the yearly rent of the registered tenancy contract (u.ae). Dubai Municipality also bills owned units on a rental value and lets residents apply to amend the fee on leased or owned units (DM services page); how the rental value of an owned home is set is not on the pages we read.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; neither page gives a start date",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "uae_leasing",
+     "where": "Registering lease agreements (Dubai)"
+    },
+    {
+     "id": "dm_services",
+     "where": "Adjust Housing Fees"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-13",
+   "note": "Example: rent AED 55,000 a year → 55,000 × 5% = 2,750 a year → AED 229.17 a month. UAE nationals are widely reported to be exempt, but neither official page we read says so, so housing_fee() does not assume it.",
+   "topic": "housing_fee",
+   "_until": null,
+   "_from_repo": "taza-ae/dubai-home-running-costs"
+  },
+  {
+   "id": "tenancy.security_deposit",
+   "title": "Security deposit paid to the landlord",
+   "value": "allowed; refunded in full or the remainder at the end of the lease",
+   "unit": "rule; the law sets no amount",
+   "applies_to": "a landlord who takes a deposit to secure maintenance of the property; the tenant returns the property as received except ordinary wear and tear (art. 21); disputes go to the Tribunal",
+   "effective_from": "2007-11-26",
+   "effective_from_basis": "issue date of Law No. 26 of 2007; in force 60 days after publication (art. 37). Articles not amended by Law No. 33 of 2008",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "law26_2007",
+     "where": "art. 20 and art. 21"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "note": "The amount is whatever the lease says. Figures such as 5% or 10% of the rent are market custom, not law.",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "dewa.move_in_security_deposit",
+   "title": "DEWA security deposit when moving in",
+   "value": {
+    "flat": 2000,
+    "villa": 4000
+   },
+   "unit": "AED, refundable; for non-residential premises DEWA sets it from consumption",
+   "applies_to": "residential premises activated through the DEWA move-in service, usually started automatically after Ejari registration. An owner's deposit is refunded only on sale of the premises.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; page last updated 16 May 2026",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_move_in",
+     "where": "Service Fees: Security Deposit"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  },
+  {
+   "id": "dewa.move_in_activation",
+   "title": "DEWA charges to connect electricity and water when moving in",
+   "value": {
+    "small_meters": 125,
+    "large_meters": 300,
+    "registration": 10,
+    "knowledge": 10,
+    "innovation": 10
+   },
+   "unit": "AED per activation",
+   "applies_to": "small meters are directly connected single and three phase meters (most homes); large meters are CT or HV meters. Holders of the Thukher and Sanad cards (UAE nationals) get 50% off the activation charges.",
+   "effective_from": null,
+   "effective_from_basis": "in force when checked; page last updated 16 May 2026",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "dewa_move_in",
+     "where": "Service Fees: Activation Charges"
+    }
+   ],
+   "kind": "primary",
+   "checked": "2026-12-17",
+   "note": "The page does not say whether VAT is added; the script adds none.",
+   "_until": null,
+   "_from_repo": "this repository (data/extra.json)"
+  }
+ ],
+ "sources": {
+  "decree1_2015": {
+   "title": "Decree No. (1) of 2015 Concerning the Sewerage Fee in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Decree%20No.%20%281%29%20of%202015.pdf",
+   "doc_date": "2015-02-03",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "manual": false,
+   "pdf": true,
+   "archive": null,
+   "archive_date": null,
+   "check": []
+  },
+  "decree47_2024": {
+   "title": "Decree No. (47) of 2024 amending Decree No. (1) of 2015 concerning the sewerage fee (Official Gazette No. 688, 13 November 2024)",
+   "publisher": "Dubai Municipality (document library)",
+   "url": "https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/",
+   "doc_date": "2024-07-10",
+   "language": "Arabic (official text; no English version is published)",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": "https://web.archive.org/web/20260607050201/https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/",
+   "archive_date": "2026-06-07",
+   "check": [
+    "Decree No. (47) of 2024"
+   ],
+   "note": "The page links the Gazette PDF on dmpmedia.dm.gov.ae (uploads/2024/12). The page title says 'Decree No. (1) of 2025'; the decree itself amends Decree No. (1) of 2015."
+  },
+  "dewa_m3_news": {
+   "title": "DEWA adopts cubic metre as the unit to measure water consumption instead of the imperial gallon starting from March 2025 billing cycle (news, 9 February 2025)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2025/02/dewa-adopts-cubic-metre-as-the-unit",
+   "doc_date": "2025-02-09",
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "March 2025 billing cycle",
+    "imperial gallon"
+   ]
+  },
+  "dewa_move_in": {
+   "title": "Activation of Electricity/Water (Move-in), service guide (Service Fees section)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in",
+   "doc_date": "page last updated 16 May 2026",
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "2,000 for a Flat",
+    "4,000 for a villa",
+    "125 for connecting electricity and water",
+    "300 for connecting"
+   ]
+  },
+  "dewa_slab_tariff": {
+   "title": "Slab Tariff (electricity, water, meter service charge, fuel surcharge)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "doc_date": "page last updated 16 May 2026; fuel surcharge block labelled December 2026",
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": true,
+   "archive": "https://web.archive.org/web/20261207220947/https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "archive_date": "2026-12-07",
+   "check": [
+    "0 - 2000",
+    "0.230",
+    "0.380",
+    "7.700",
+    "10.120",
+    "Meter Type 3",
+    "Fuel Surcharge - ",
+    "0.060/kWh",
+    "1.100/m³",
+    "5% VAT is applicable"
+   ]
+  },
+  "dewa_slab_tariff_archive": {
+   "title": "Slab Tariff page as kept by the Internet Archive, every copy since October 2019 (source of the fuel surcharge history)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA); copies by the Internet Archive",
+   "url": "https://web.archive.org/web/2019*/https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "doc_date": "copies of 24 October 2019 to 7 December 2026",
+   "language": "English",
+   "checked": "2026-12-13",
+   "manual": true,
+   "archive": null,
+   "archive_date": null,
+   "check": [],
+   "note": "Each row of tables/dewa_fuel_surcharge.csv links the dated copy it was read from."
+  },
+  "dld_ejari": {
+   "title": "Register / renew a tenancy contract, Ejari (e-service page, Fees section)",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/registration-and-renewal-of-lease-application/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "archive": null,
+   "archive_date": null,
+   "check": [
+    "Total: 177.75 AED",
+    "Total: 220 AED",
+    "AED 100 for registering a tenancy contract"
+   ]
+  },
+  "dm_services": {
+   "title": "Dubai Municipality Services: Adjust Housing Fees",
+   "publisher": "Dubai Municipality",
+   "url": "https://www.dm.gov.ae/dubai-municipality-services/",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": "https://web.archive.org/web/20260611125719/https://www.dm.gov.ae/dubai-municipality-services/",
+   "archive_date": "2026-06-11",
+   "check": [
+    "Adjust Housing Fees",
+    "housing fees on leased or owned units based on rental value"
+   ]
+  },
+  "law26_2007": {
+   "title": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "doc_date": "2007",
+   "language": "English translation; the Arabic text prevails",
+   "checked": "2026-12-17",
+   "archive": "https://web.archive.org/web/20261130051051/https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "archive_date": "2026-11-30",
+   "check": [
+    "Lease Contract"
+   ]
+  },
+  "uae_leasing": {
+   "title": "Leasing a property in the UAE",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "doc_date": null,
+   "language": "English",
+   "checked": "2026-12-17",
+   "manual": false,
+   "archive": "https://web.archive.org/web/20261213194325/https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "archive_date": "2026-12-13",
+   "check": [
+    "Tenants must pay housing fees to Dubai Municipality, which is calculated at the rate of 5 per cent of the yearly rental charges",
+    "added to the monthly electricity and water bills"
+   ]
+  }
+ }
+}

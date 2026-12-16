@@ -1,0 +1,23 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.8", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Skill data is up to date with data/
+        run: python3 tools/build.py --check
+      - name: Static checks (format, imports, citations)
+        run: python3 -m unittest discover -s tests -v
+      - name: 40 questions, no network and no writes
+        run: python3 tests/run_questions.py
