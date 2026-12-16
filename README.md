@@ -81,17 +81,15 @@ works on its own. The list of tools that read the format, and where each one loo
 
 ## What is in it
 
-```
-skills/                     five skills, each a folder with SKILL.md, scripts/ and data/
-data/rules.csv              every rule record in one table (column guide in data/README.md)
-data/rules.json             the same records merged, with their sources
-data/extra.json             11 records added here (tenancy articles, DEWA move-in, the 2026 shared housing law)
-data/upstream/              copies of the live taza-ae repos the records come from, with commit and checksum
-tests/                      40 questions, the guard that blocks network and writes, static checks
-tools/build.py              builds each skill's data from data/; --check fails if anything is stale
-figures/                    two neutral charts, CC BY 4.0
-FACTS.md, GAPS.md           ten facts to quote; what is missing or unverified
-```
+- [`skills/`](skills/): five skills, each a folder with `SKILL.md`, `scripts/` and `data/`
+- [`data/rules.csv`](data/rules.csv): every rule record in one table ([column guide](data/README.md));
+  [`data/rules.json`](data/rules.json): the same records with their sources
+- [`data/extra.json`](data/extra.json): 11 records added here (tenancy articles, DEWA move-in, the 2026 shared housing law)
+- [`data/upstream/`](data/upstream/): copies of the live taza-ae repositories the records come from, with commit and checksum
+- [`tests/`](tests/): 40 questions, the guard that blocks network and writes, static checks
+- [`tools/build.py`](tools/build.py): builds each skill's data from `data/`; `--check` fails if anything is stale
+- [`figures/`](figures/): two neutral charts, CC BY 4.0
+- [`FACTS.md`](FACTS.md) and [`GAPS.md`](GAPS.md): ten facts to quote; what is missing or unverified
 
 ## How it works
 
