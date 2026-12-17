@@ -164,16 +164,15 @@ or write to info@taza.ae with the official link.
 
 ## More open data from Taza
 
-- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent and
-  Golden Visa rules as versioned records with their official sources
-- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
-  sewerage fees, Salik and parking as data
-- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): everything a tenant pays before the keys,
-  with the market customs (deposit, commission) and a timeline from lease to deposit back
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): what the codes in the DLD open data files mean
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
 - [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
   models know Dubai property rules
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
+  comes back and when, with a calculator
+- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
+  hold, let and sell in Dubai and eight other places, with a calculator
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On taza.ae: [Buying a home in Dubai](https://taza.ae/buy/) · [Golden Visa through property](https://taza.ae/golden-visa/) · [Where our figures come from](https://taza.ae/data-sources/)
 
