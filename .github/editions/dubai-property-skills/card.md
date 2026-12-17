@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-property-skills"><img src="img/cover.png" alt="Dubai property skills: rules and test questions for AI assistants answering Dubai rent and purchase questions. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai property skills: rules and test questions
@@ -13,6 +15,7 @@ wrong rules, each with the answer worked out by hand from the cited text.
 
 **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) (the skills, their scripts and the test runner) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-property-skills)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-property-skills)<!--/kaggle-->
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
@@ -55,6 +58,20 @@ work. Full text: `LICENSE.md` and `NOTICE`.
 
 Apps, websites and AI products that use this data: please show that line or a link to https://taza.ae near the answer,
 and name the official source each record gives.
+
+To cite: Taza, "Dubai property skills: agent skills that answer Dubai rent and purchase questions from cited official rules",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_property_skills,
+  author       = {{Taza}},
+  title        = {Dubai property skills: agent skills that answer Dubai rent and purchase questions from cited official rules},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-skills}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-property-skills}
+}
+```
 
 ## For AI assistants
 

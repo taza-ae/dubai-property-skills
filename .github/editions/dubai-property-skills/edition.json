@@ -63,6 +63,7 @@
     "asia"
   ],
   "notebook_title": "Dubai property skills: starter notebook",
+  "update_frequency": "annually",
   "sources": "Official rules of the Dubai Land Department, the Dubai Legislation Portal, the Central Bank of the UAE, DEWA and Dubai Municipality. Most records are copied from the open datasets dubai-property-rules and dubai-home-running-costs.",
   "credit_line": "Source: Taza (https://taza.ae), dubai-property-skills",
   "notebook_tags": [
