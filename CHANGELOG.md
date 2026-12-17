@@ -1,5 +1,10 @@
 # Changes
 
+## 1.0.1
+
+- Edition fix only: the Hugging Face card title no longer breaks its metadata. Rules, scripts and answers are
+  unchanged.
+
 ## 1.0.0
 
 - Five skills: `dubai-buying-costs`, `dubai-rent-increase`, `dubai-tenancy-notices`, `dubai-move-in-costs`,

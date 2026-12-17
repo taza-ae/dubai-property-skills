@@ -6,7 +6,7 @@ compatibility: Python 3.8 or later, standard library only. Reads its own files; 
 metadata:
   author: Taza
   homepage: https://github.com/taza-ae/dubai-property-skills
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubai tenancy notices and eviction
