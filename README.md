@@ -4,6 +4,8 @@
 
 # Dubai property skills
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319329.svg)](https://doi.org/10.5281/zenodo.25319329)
+
 **Buying a ready AED 1.5 million home in Dubai with a AED 1.2 million mortgage costs AED 67,990 in Land Department and
 trustee fees, 4.53% of the price, under Executive Council Resolution No. 30 of 2013 and the DLD fee pages as read on
 17 December 2026.** This repository has five small agent skills that work out answers like that one from official
@@ -176,7 +178,7 @@ or write to info@taza.ae with the official link.
 
 On taza.ae: [Buying a home in Dubai](https://taza.ae/buy/) · [Golden Visa through property](https://taza.ae/golden-visa/) · [Where our figures come from](https://taza.ae/data-sources/)
 
-Also on: [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-skills) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-skills) (the rule table and the test questions)
+Also on: [Zenodo](https://doi.org/10.5281/zenodo.25319329) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-skills) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-skills) (the rule table and the test questions)
 
 ## ملخص بالعربية
 
@@ -216,6 +218,7 @@ are on the map at [taza.ae](https://taza.ae/).
   year      = {2026},
   version   = {1.0.2},
   url       = {https://github.com/taza-ae/dubai-property-skills},
+  doi       = {10.5281/zenodo.25319329},
   note      = {Rules from Dubai Land Department, Dubai Legislation Portal, CBUAE, DEWA and Dubai Municipality sources. https://taza.ae}
 }
 ```
