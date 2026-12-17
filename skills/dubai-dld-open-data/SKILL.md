@@ -6,7 +6,7 @@ compatibility: Python 3.8 or later, standard library only. Reads its own files; 
 metadata:
   author: Taza
   homepage: https://github.com/taza-ae/dubai-property-skills
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Reading a DLD open-data file

@@ -1,5 +1,9 @@
 # Changes
 
+## 1.0.2
+
+- First release archived on Zenodo, with a DOI. Rules, scripts and answers are unchanged.
+
 ## 1.0.1
 
 - Edition fix only: the Hugging Face card title no longer breaks its metadata. Rules, scripts and answers are
