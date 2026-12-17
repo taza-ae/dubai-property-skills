@@ -35,7 +35,7 @@ reads. Any assistant or agent tool that reads that format can load them.
 | [`dubai-buying-costs`](skills/dubai-buying-costs/SKILL.md) | DLD transfer, Oqood, title deed, trustee and mortgage fees; the largest loan under the Central Bank caps; the Golden Visa property line; the early settlement fee cap | ECR 30/2013, DLD e-service pages, CBUAE Rulebook, GDRFA and u.ae |
 | [`dubai-rent-increase`](skills/dubai-rent-increase/SKILL.md) | Whether a rent increase at renewal is within the cap, and whether the 90-day notice came in time | Decree 43/2013, Law 26/2007 as amended by Law 33/2008 |
 | [`dubai-tenancy-notices`](skills/dubai-tenancy-notices/SKILL.md) | Eviction grounds during and at the end of a lease, the 12-month notice and how it must be served, unpaid rent, renewal, deposit, sale of a let home | Law 26/2007 arts. 6, 7, 14, 20, 21, 25, 26, 28; Law 33/2008; Law No. 4 of 2026 (release) |
-| [`dubai-move-in-costs`](skills/dubai-move-in-costs/SKILL.md) | Ejari, DEWA deposit and activation, the housing fee, a monthly DEWA bill with sewerage fee for a date | DLD Ejari page, DEWA tariff and move-in pages, Decrees 1/2015 and 47/2024 |
+| [`dubai-move-in-costs`](skills/dubai-move-in-costs/SKILL.md) | Ejari, DEWA deposit and activation, the housing fee, a monthly DEWA bill with sewerage fee for a date; the full tenant picture with deposit and commission is in [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs) | DLD Ejari page, DEWA tariff and move-in pages, Decrees 1/2015 and 47/2024 |
 | [`dubai-dld-open-data`](skills/dubai-dld-open-data/SKILL.md) | What is in a DLD transactions or rent contracts file a user downloaded, codes decoded, medians by area, rooms or month with the usual traps removed | DLD open data, data.dubai schemas, DLD code lists |
 
 ## A sample answer
@@ -168,6 +168,8 @@ or write to info@taza.ae with the official link.
   Golden Visa rules as versioned records with their official sources
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): everything a tenant pays before the keys,
+  with the market customs (deposit, commission) and a timeline from lease to deposit back
 - [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): what the codes in the DLD open data files mean
 - [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
   models know Dubai property rules

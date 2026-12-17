@@ -14,8 +14,8 @@
   },
   "files": [
     "data/rules.csv",
+    "data/questions.csv",
     "data/rules.json",
-    "tests/questions.json",
     "FACTS.md",
     "GAPS.md",
     "LICENSE.md",
@@ -49,6 +49,10 @@
       "config_name": "rules",
       "data_files": "data/rules.csv",
       "default": true
+    },
+    {
+      "config_name": "questions",
+      "data_files": "data/questions.csv"
     }
   ],
   "kaggle_keywords": [
@@ -59,5 +63,10 @@
     "asia"
   ],
   "notebook_title": "Dubai property skills: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-property-skills"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-property-skills",
+  "notebook_tags": [
+    "finance",
+    "law",
+    "beginner"
+  ]
 }

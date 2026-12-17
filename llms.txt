@@ -27,3 +27,4 @@ Information from public sources, not legal, tax or investment advice; the author
 
 - [Taza](https://taza.ae/): a free map of Dubai homes with registered prices and rents of each building
 - [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): the rule records these skills copy
+- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): all a tenant pays before the keys, with deposit, commission and a timeline

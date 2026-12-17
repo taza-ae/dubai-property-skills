@@ -101,7 +101,26 @@ def outputs():
     out["data/rules.json"] = (json.dumps({"about": "All records used by the skills, merged by tools/build.py.",
                                           "rules": rules, "sources": sources}, indent=1, ensure_ascii=False) + "\n").encode()
     out["data/rules.csv"] = flat_csv(rules, sources)
+    out["data/questions.csv"] = questions_csv()
     return out
+
+
+SCRIPT = {"dubai-buying-costs": "buying_costs.py", "dubai-rent-increase": "rent_increase.py",
+          "dubai-tenancy-notices": "notices.py", "dubai-move-in-costs": "move_in.py",
+          "dubai-dld-open-data": "dld_data.py"}
+
+
+def questions_csv():
+    """The test questions of tests/questions.json as one table, for the dataset editions."""
+    qs = json.load(open(os.path.join(ROOT, "tests", "questions.json"), encoding="utf-8"))["questions"]
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["id", "skill", "question", "trap", "command", "checks", "why"])
+    for q in qs:
+        w.writerow([q["id"], q["skill"], q["question"], q.get("trap") or "",
+                    " ".join(["python3", "%s/scripts/%s" % (q["skill"], SCRIPT[q["skill"]])] + q["args"]),
+                    json.dumps(q["checks"], ensure_ascii=False, separators=(",", ":")), q["why"]])
+    return buf.getvalue().encode()
 
 
 CSV_COLUMNS = ["id", "skills", "title", "value", "unit", "effective_from", "until", "kind", "source_ids", "source_urls",

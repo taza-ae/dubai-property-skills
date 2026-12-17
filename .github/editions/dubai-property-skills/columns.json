@@ -1,0 +1,64 @@
+{
+ "rules.csv": {
+  "description": "One row per dated rule record used by the five skills: purchase fees, mortgage caps, rent increase bands, notice periods, move-in and DEWA charges, each with its official source, the date it applies from and the date the source was read.",
+  "columns": {
+   "id": "Rule id, such as dld.transfer_fee. A rule that changed has one row per version, with the same id",
+   "skills": "The skills that use the rule, space separated; empty if no skill uses it",
+   "title": "What the rule is, in plain words",
+   "value": "The value as JSON text: a number (0.04 = 4%), an amount in AED, a count, an object or a list of bands; read it with unit",
+   "unit": "The unit of value, such as share of the sale value or months",
+   "effective_from": "First day the version applies (YYYY-MM-DD); empty when the official page gives no start date",
+   "until": "First day the version no longer applies; empty when it still applies",
+   "kind": "primary (a law or the page of the authority that charges the fee) or secondary (an official release about a law whose text was not found)",
+   "source_ids": "Ids of the sources the record cites, space separated; details in rules.json",
+   "source_urls": "Links of those sources, in the same order",
+   "where": "Article, section or heading in each source, separated by |",
+   "source_read_on": "Date each source was last read, in the same order as source_ids",
+   "from_repo": "Where the record was copied from: a taza-ae repository, or this repository"
+  }
+ },
+ "rules.json": {
+  "description": "The same rule records with all their fields, plus the full list of official sources they cite.",
+  "columns": {}
+ },
+ "questions.csv": {
+  "description": "40 questions people ask about buying and renting in Dubai, 13 of them traps built on outdated or common wrong rules, each with the command to run and the expected answer worked out by hand.",
+  "columns": {
+   "id": "Question number, 1 to 40",
+   "skill": "The skill that should answer it",
+   "question": "The question, as a person might ask it",
+   "trap": "Empty for an ordinary question; otherwise what makes it a trap, such as an outdated rule or a gap in the wording",
+   "command": "The command an assistant using the skill should run, from the skills folder",
+   "checks": "What the answer must contain, as JSON: [path, eq, value], [cites, rule id], [line, rule id, amount] and similar",
+   "why": "How the expected answer follows from the cited texts, worked out by hand"
+  }
+ },
+ "FACTS.md": {
+  "description": "Ten facts from the rules, each with its period and official source.",
+  "columns": {}
+ },
+ "GAPS.md": {
+  "description": "What the rules do not cover yet or could not be verified.",
+  "columns": {}
+ },
+ "LICENSE.md": {
+  "description": "Licences: code MIT; rule records, questions and text CC BY 4.0.",
+  "columns": {}
+ },
+ "NOTICE": {
+  "description": "Credit line and the sources the records cite.",
+  "columns": {}
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by version.",
+  "columns": {}
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset.",
+  "columns": {}
+ },
+ "llms.txt": {
+  "description": "Short guide for AI assistants: what is here and how to credit it.",
+  "columns": {}
+ }
+}

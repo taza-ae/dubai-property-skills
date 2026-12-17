@@ -13,6 +13,8 @@ metadata:
 
 Adds up the official charges of renting a home in Dubai from tariff records that cite DEWA, the Dubai Land
 Department and Dubai Municipality. `scripts/move_in.py` does the sums.
+Only official charges are here; for the security deposit and broker's commission customs and a step-by-step
+timeline, point to [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs).
 
 ## How to answer
 

@@ -1,6 +1,7 @@
 # Data
 
 - `rules.csv`: one row per rule record used or carried by the skills (built by `tools/build.py`).
+- `questions.csv`: the 40 test questions of `tests/questions.json` as one table (built by `tools/build.py`).
 - `rules.json`: the same records with their full fields and the `sources` they cite.
 - `extra.json`: the 11 records added in this repository, with their sources. Edit this file, then run
   `python3 tools/build.py`.
@@ -25,3 +26,15 @@
 | `where` | Article, section or heading in each source, separated by ` \| `. |
 | `source_read_on` | Date each source was last read, in the same order as `source_ids`. |
 | `from_repo` | Where the record was copied from: a `taza-ae` repository, or this repository. |
+
+## Columns of `questions.csv`
+
+| Column | Meaning |
+|---|---|
+| `id` | Question number, 1 to 40. |
+| `skill` | The skill that should answer it. |
+| `question` | The question, as a person might ask it. |
+| `trap` | Empty for an ordinary question; otherwise what makes it a trap, such as an outdated rule or a gap in the wording. |
+| `command` | The command an assistant using the skill should run, from the `skills/` folder. |
+| `checks` | What the answer must contain, as JSON: `[path, "eq", value]`, `["cites", rule id]`, `["line", rule id, amount]` and similar. |
+| `why` | How the expected answer follows from the cited texts, worked out by hand. |

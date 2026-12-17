@@ -35,7 +35,7 @@ gives no start date: the rule was in force when the page was read.
 |---|---|
 | `rules.csv` | One row per rule record: value, unit, dates, source links, the article, the date each source was read, the skills that use it |
 | `rules.json` | The same records with all their fields, and the official sources they cite |
-| `questions.json` | 40 test questions with the command a skill runs and the expected answer, 13 marked as traps |
+| `questions.csv` | 40 test questions with the command a skill runs, what the answer must contain and why, 13 marked as traps |
 | `FACTS.md` | Ten facts with period and source |
 | `GAPS.md` | What is missing or unverified |
 
