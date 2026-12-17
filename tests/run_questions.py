@@ -83,7 +83,7 @@ def basic(out, skill):
 def run(q, cwd):
     script = os.path.join(ROOT, "skills", q["skill"], "scripts", SCRIPTS[q["skill"]])
     args = [os.path.join(ROOT, a) if a.startswith("tests/fixtures/") else a for a in q["args"]]
-    p = subprocess.run([sys.executable, "-I", os.path.join(HERE, "guard_run.py"), script] + args,
+    p = subprocess.run([sys.executable, "-I", "-B", os.path.join(HERE, "guard_run.py"), script] + args,
                        cwd=cwd, capture_output=True, text=True, timeout=120, env={"PATH": os.environ.get("PATH", "")})
     out = json.loads(p.stdout) if p.returncode == 0 and p.stdout.strip() else {}
     if "blocked by test guard" in p.stderr:
