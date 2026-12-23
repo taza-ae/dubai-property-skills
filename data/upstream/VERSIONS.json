@@ -1,5 +1,5 @@
 {
- "about": "Where each file in data/upstream/ was copied from. Re-run work/assemble.py to refresh.",
+ "about": "Where each file in data/upstream/ was copied from. To refresh, copy the files again from the repositories named here, then run tools/build.py.",
  "files": [
   {
    "file": "data/upstream/property-rules.json",
