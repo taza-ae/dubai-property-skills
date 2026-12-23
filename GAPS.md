@@ -20,8 +20,8 @@ empty rather than filled from memory. Status as of 17 December 2026.
   "more than" for 70%; exactly 5 million is in neither. The script uses the lower cap and says why.
 - **DEWA activation charges.** DEWA's move-in page lists the charges without saying whether VAT is added. The script
   shows them as listed.
-- **DEWA move-in page** has no archived copy in the Internet Archive; the figures were read in a browser on
-  17 December 2026.
+- **DEWA move-in page.** The figures were read in a browser on 17 December 2026; the Internet Archive's copy of
+  14 July 2026 shows the same deposit and activation charges.
 - **DLD website "Download as CSV" files.** The column names were read from the table header of the DLD's own page.
   We have not seen a real exported file, so its date format is untested; the reader accepts the common formats and
   says when a date cannot be read.
