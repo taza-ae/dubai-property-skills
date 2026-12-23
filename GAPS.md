@@ -7,7 +7,7 @@ empty rather than filled from memory. Status as of 17 December 2026.
 
 | What | Why | What the skills do |
 |---|---|---|
-| Rental Disputes Center fees | The fee pages on dubailand.gov.ae return "not found"; rdc.gov.ae builds its pages in the browser and we did not find a fee schedule on it for this release. | Name the Rental Disputes Center and link it, give no fee. |
+| Rental Disputes Center fees | Not added to this release. The fee pages on dubailand.gov.ae return "not found"; the fees are on the service pages of rdc.gov.ae. The fee for a money claim is in [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs). | Name the Rental Disputes Center and link it, give no fee. |
 | DLD Rental Index averages | The index is behind a captcha on the DLD site. | The rent increase skill asks the user for the index average. |
 | Full text of Law No. 4 of 2026 on shared housing | Not found in the Dubai Legislation Portal on 17 December 2026; the record uses the Government of Dubai Media Office release. | Say the law exists, what the release says, and that its date and details should be checked; `effective_from` is empty. |
 | A legal amount for a tenant's security deposit | Law 26/2007 arts. 20 and 21 require a deposit to be returned, but set no amount. 5% or 10% is market custom. | Say there is no legal amount; add none to totals unless given. |

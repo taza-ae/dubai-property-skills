@@ -139,8 +139,8 @@ in this repository.
   Law 26/2007, but the skills are written and tested for homes.
 - **The Rental Index is not here.** The rent increase skill needs the index average, which the user looks up on the
   DLD's [Rental Index](https://dubailand.gov.ae/en/eservices/rental-index/) page; that page sits behind a captcha.
-- **No Rental Disputes Center fees.** We could not read them on an official page a script or a browser could open
-  for this release; see [GAPS.md](GAPS.md).
+- **No Rental Disputes Center fees.** They are not in this release; the fee for a money claim is in
+  [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs). See [GAPS.md](GAPS.md).
 - **Law No. 4 of 2026 on shared housing** is given from the Government of Dubai Media Office release; the full text
   was not found, so its date and details are open.
 - **Rules change.** A record is right as of the date its source was read. Re-run `tools/build.py` after updating
