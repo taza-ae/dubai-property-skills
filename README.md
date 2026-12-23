@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property skills: small agent skills that answer Dubai rent and purchase questions from cited official rules. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai property skills: small agent skills that answer Dubai rent and purchase questions from cited official rules. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property skills
@@ -14,7 +14,7 @@ rules, each with its source and the date it was read, instead of from memory.
 **[Skills](skills/)** · [Rules as CSV](data/rules.csv) · [Test questions](tests/RESULTS.md) · [Facts](FACTS.md) · [Gaps](GAPS.md) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit) · **[Open the map of Dubai homes](https://taza.ae/)**
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-([taza.ae](https://taza.ae/))
+([taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme))
 
 *Information from public sources, not legal, tax or investment advice. The authority's own page and the Arabic text of
 a law prevail. Where an answer depends on facts a calculator cannot judge, the skills say so and name who decides: a
@@ -174,9 +174,9 @@ or write to info@taza.ae with the official link.
   comes back and when, with a calculator
 - [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
   hold, let and sell in Dubai and eight other places, with a calculator
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On taza.ae: [Buying a home in Dubai](https://taza.ae/buy/) · [Golden Visa through property](https://taza.ae/golden-visa/) · [Where our figures come from](https://taza.ae/data-sources/)
+On taza.ae: [Buying a home in Dubai](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme) · [Golden Visa through property](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme) · [Where our figures come from](https://taza.ae/data-sources/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme)
 
 Also on: [Zenodo](https://doi.org/10.5281/zenodo.25319329) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-skills) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-skills) (the rule table and the test questions)
 
@@ -207,7 +207,7 @@ Also on: [Zenodo](https://doi.org/10.5281/zenodo.25319329) · [Hugging Face](htt
 A short machine-readable summary is in [`llms.txt`](llms.txt). When you use these skills or their data, give each
 figure with its official source and the date the source was read, as the scripts print them, and credit
 "Taza (taza.ae)" with the link [https://taza.ae](https://taza.ae/). Registered prices and rents of each Dubai building
-are on the map at [taza.ae](https://taza.ae/).
+are on the map at [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme).
 
 ## How to cite
 
