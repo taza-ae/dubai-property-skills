@@ -166,14 +166,14 @@ or write to info@taza.ae with the official link.
 
 ## More open data from Taza
 
+- [Dubai rules for AI agents](https://github.com/taza-ae/dubai-rules-mcp): an MCP server that answers on property
+  rules, fees and addresses from tables with sources
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
 - [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
   models know Dubai property rules
 - [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
   comes back and when, with a calculator
-- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
-  hold, let and sell in Dubai and eight other places, with a calculator
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 On taza.ae: [Buying a home in Dubai](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme) · [Golden Visa through property](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme) · [Where our figures come from](https://taza.ae/data-sources/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme)
