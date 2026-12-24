@@ -1,5 +1,14 @@
 # Changes
 
+## 1.0.3
+
+Every rule, figure and answer is unchanged.
+
+- DEWA's move-in page now has an archived copy, of 14 July 2026, with the same deposit and activation charges.
+- GAPS.md says where the Rental Disputes Center publishes its fees and where the fee for a money claim is given.
+- The starter notebook reads the tables of the release it came with.
+- Checks of the links and of the release number, the one in each skill included, on every push.
+
 ## 1.0.2
 
 - First release archived on Zenodo, with a DOI. Rules, scripts and answers are unchanged.

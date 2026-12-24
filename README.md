@@ -216,7 +216,7 @@ are on the map at [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referr
   author    = {{Taza}},
   title     = {Dubai property skills: agent skills that answer Dubai rent and purchase questions from cited official rules},
   year      = {2026},
-  version   = {1.0.2},
+  version   = {1.0.3},
   url       = {https://github.com/taza-ae/dubai-property-skills},
   doi       = {10.5281/zenodo.25319329},
   note      = {Rules from Dubai Land Department, Dubai Legislation Portal, CBUAE, DEWA and Dubai Municipality sources. https://taza.ae}

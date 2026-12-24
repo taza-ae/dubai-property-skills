@@ -38,6 +38,13 @@ class SkillFormat(unittest.TestCase):
             self.assertLessEqual(len(s), 64)
             self.assertTrue(0 < len(fm.get("description", "")) <= 1024, s)
 
+    def test_each_skill_names_this_release(self):
+        with open(os.path.join(ROOT, "CITATION.cff"), encoding="utf-8") as f:
+            release = re.search(r'^version: *"?([0-9.]+)', f.read(), re.M).group(1)
+        for s in SKILLS:
+            with open(os.path.join(ROOT, "skills", s, "SKILL.md"), encoding="utf-8") as f:
+                self.assertIn('\n  version: "%s"\n' % release, f.read(), s)
+
     def test_credit_line_in_each_skill(self):
         for s in SKILLS:
             self.assertIn("Source: Taza (https://taza.ae), dubai-property-skills",
