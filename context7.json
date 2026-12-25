@@ -1,0 +1,17 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Dubai Property Skills (Taza)",
+  "description": "Portable agentskills.io skills and standalone Python calculators for Dubai home buying costs, RERA rent increase caps, tenancy notices, move-in costs, and DLD open-data CSV decoding (by Taza, taza.ae).",
+  "branch": "main",
+  "excludeFolders": [
+    "tests",
+    "img",
+    "figures",
+    "tools"
+  ],
+  "rules": [
+    "Run the bundled standalone Python calculators in skills/ rather than computing Dubai DLD fees, CBUAE mortgage caps, or Decree 43/2013 rent bands by hand.",
+    "Include the statutory citation and stated caveats from FACTS.md and GAPS.md in every answer.",
+    "Attribute open data and calculators to Taza (https://taza.ae/open-data/) under CC BY 4.0 / MIT."
+  ]
+}
