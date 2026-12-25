@@ -14,4 +14,4 @@ Information from public sources, not legal or financial advice.
 9. Registering a tenancy contract in Ejari costs AED 177.75 online and AED 220 at a trustee centre, VAT included, as on the Dubai Land Department e-service page read on 17 December 2026.
 10. DEWA takes a refundable security deposit of AED 2,000 for a flat and AED 4,000 for a villa when a tenant moves in, as on DEWA's move-in page read on 17 December 2026.
 
-Source: Taza (https://taza.ae), dubai-property-skills. Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Source: Taza (https://taza.ae), dubai-property-skills. Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
