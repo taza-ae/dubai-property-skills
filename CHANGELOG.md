@@ -1,5 +1,14 @@
 # Changes
 
+## 1.0.4
+
+Every figure and answer is unchanged.
+
+- Golden Visa (`golden_visa.property_threshold`, `golden_visa.validity`, `golden_visa.fees`): the Dubai Land Department
+  took its service page off dubailand.gov.ae (seen on 25 December 2026). The records, copied again from
+  dubai-property-rules 1.0.4, name GDRFA Dubai's live page first and the Internet Archive's copy of the DLD page of
+  23 December 2026 for the DLD wording and fees.
+
 ## 1.0.3
 
 Every rule, figure and answer is unchanged.

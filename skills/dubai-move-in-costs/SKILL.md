@@ -6,7 +6,7 @@ compatibility: Python 3.8 or later, standard library only. Reads its own files; 
 metadata:
   author: Taza
   homepage: https://github.com/taza-ae/dubai-property-skills
-  version: "1.0.3"
+  version: "1.0.4"
 ---
 
 # Dubai move-in and running costs
