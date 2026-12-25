@@ -13,7 +13,7 @@ rules, each with its source and the date it was read, instead of from memory.
 
 **[Skills](skills/)** · [Rules as CSV](data/rules.csv) · [Test questions](tests/RESULTS.md) · [Facts](FACTS.md) · [Gaps](GAPS.md) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit) · **[Open the map of Dubai homes](https://taza.ae/)**
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 ([taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=readme))
 
 *Information from public sources, not legal, tax or investment advice. The authority's own page and the Arabic text of
@@ -163,6 +163,12 @@ the Rental Disputes Center or a court.
 
 **How do I report a rule that has changed?** [Open an issue](https://github.com/taza-ae/dubai-property-skills/issues)
 or write to info@taza.ae with the official link.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-skills&utm_content=about)**
 
 ## More open data from Taza
 

@@ -18,7 +18,7 @@ wrong rules, each with the answer worked out by hand from the cited text.
 [DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-property-skills)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-property-skills)<!--/kaggle-->
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 *Information from public sources, not legal, tax or investment advice. The authority's own page and the Arabic text of
 a law prevail.*
@@ -81,5 +81,8 @@ https://taza.ae. Registered prices and rents of each Dubai building are on https
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes. A rule has changed?
-[Report it on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae with the official link.
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
+A rule has changed? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae with the official link.
