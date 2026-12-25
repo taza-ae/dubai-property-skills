@@ -4,9 +4,9 @@
   {
    "file": "data/upstream/property-rules.json",
    "repo": "https://github.com/taza-ae/dubai-property-rules",
-   "commit": "7c7f851e3da1da266d79101800a8494cc7a2d3b7",
+   "commit": "70715bf314aefafb98fc03f1c2358756fb06b92b",
    "path": "python/dubai_property_rules/rules.json",
-   "sha256_upstream": "2be4c969b9606ddc2d0d73cb27f7c81186a9f9790e15738e0abbb1b7978b0f5c",
+   "sha256_upstream": "87ca3cc7d2473625b712faaaf89d3f7937263636a777f74cb1257f060778c20d",
    "changed_here": "sources: 'checked' kept at 2026-12-17 where re-read here on that day"
   },
   {

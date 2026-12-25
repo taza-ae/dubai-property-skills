@@ -800,9 +800,9 @@
     }
    ],
    "kind": "primary",
-   "checked": "2026-12-25",
+   "checked": "2026-12-13",
    "see_also": "https://taza.ae/golden-visa/",
-   "note": "The DLD page's description also says that for a mortgaged property a bank letter 'indicating AED 2 million paid amount' is needed, while its Terms ask only for a letter stating the paid amount and the balance; ask DLD which applies to a given case. Off-plan property is not addressed on either page. On 25 December 2026 the DLD service page was no longer on dubailand.gov.ae (its address answers 'Page Not Found' and the service is not in DLD's list of services); the DLD wording is from the copy the Internet Archive took on 23 December 2026. GDRFA's page is live and states the AED 2 million total, the mortgage, the joint share and the lien.",
+   "note": "The DLD page's description also says that for a mortgaged property a bank letter 'indicating AED 2 million paid amount' is needed, while its Terms ask only for a letter stating the paid amount and the balance; ask DLD which applies to a given case. Off-plan property is not addressed on either page. On 25 December 2026 the DLD page was no longer on dubailand.gov.ae; its wording is from the Internet Archive's copy of 23 December 2026. GDRFA's page is live.",
    "topic": "golden_visa"
   },
   {
@@ -829,7 +829,7 @@
     }
    ],
    "kind": "primary",
-   "checked": "2026-12-25",
+   "checked": "2026-12-13",
    "note": "The federal portal u.ae lists '5 years (real estate investments)' in its category table, while the Dubai pages of DLD and GDRFA, the issuing bodies, say 10 years. The value follows the issuing bodies.",
    "topic": "golden_visa"
   },
@@ -859,8 +859,8 @@
     }
    ],
    "kind": "primary",
-   "checked": "2026-12-25",
-   "note": "These are the fees DLD listed on its service page. On 25 December 2026 that page was no longer on dubailand.gov.ae, and no other official page lists DLD's part of the fees; the figures are from the copy the Internet Archive took on 23 December 2026. GDRFA's page lists only its own permit fee (AED 1,100 plus small charges). Ask the service centre for the fees of the day.",
+   "checked": "2026-12-13",
+   "note": "On 25 December 2026 the DLD page was no longer on dubailand.gov.ae, and no live official page lists DLD's part of the fees; the figures are from the Internet Archive's copy of 23 December 2026. Ask the service centre for the fees of the day.",
    "topic": "golden_visa"
   }
  ],
@@ -961,7 +961,7 @@
    ]
   },
   "dld_golden_visa": {
-   "title": "Golden Visa application, investor (e-service page; archived copy of 23 December 2026, the page has left the DLD site)",
+   "title": "Golden Visa application, investor (e-service page; archived copy of 23 December 2026)",
    "publisher": "Dubai Land Department",
    "url": "https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
    "doc_date": null,
